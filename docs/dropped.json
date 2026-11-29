@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29 07:51 IST",
-"count": 367,
+"updated": "2026-11-29 19:49 IST",
+"count": 361,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -385,14 +385,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Legal",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8010488003"
-},
-{
-"title": "Legal Intern (Practicante / Becario de Derecho)",
-"company": "Sezzle",
-"location": "Anywhere in the World",
-"source": "We Work Remotely",
-"why": "excluded word: Legal",
-"url": "https://weworkremotely.com/remote-jobs/sezzle-legal-intern-practicante-becario-de-derecho"
 },
 {
 "title": "MBA Intern – KKR Capstone Team - Singapore - 6 months",
@@ -1995,14 +1987,6 @@
 "url": "https://himalayas.app/companies/ambitious-africa/jobs/partnership-intern-creative-gateway-refugee-project?utm_source=api"
 },
 {
-"title": "Binance Accelerator Program - User Communications Specialist (Chinese Content)",
-"company": "Binance",
-"location": "Hong Kong,  Malaysia,  Singapore",
-"source": "Jobicy",
-"why": "role not in your list",
-"url": "https://jobicy.com/jobs/164612-binance-accelerator-program-user-communications-specialist-chinese-content"
-},
-{
 "title": "India Intern",
 "company": "BowerGroupAsia",
 "location": "India",
@@ -2283,6 +2267,14 @@
 "url": "https://himalayas.app/companies/jobsforlebanon/jobs/architectural-intern?utm_source=api"
 },
 {
+"title": "Associate, Fund Administration (Intern)",
+"company": "Juniper Square",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/164803-associate-fund-administration-intern"
+},
+{
 "title": "Communications Intern",
 "company": "Keeper Security, Inc.",
 "location": "United States",
@@ -2345,46 +2337,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship?utm_source=api"
-},
-{
-"title": "Android Intern",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "role not in your list",
-"url": "https://apply.workable.com/j/735C37A03A"
-},
-{
-"title": "Performance Marketing - Content (Intern - Hindi)",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "role not in your list",
-"url": "https://apply.workable.com/j/C3694BE36E"
-},
-{
-"title": "Performance Marketing - Content (Intern - South)",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "role not in your list",
-"url": "https://apply.workable.com/j/25BD5D01CD"
-},
-{
-"title": "React Native-Intern",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "role not in your list",
-"url": "https://apply.workable.com/j/F22BE8359C"
-},
-{
-"title": "Social Media Content Marketer - Intern (Hindi)",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "role not in your list",
-"url": "https://apply.workable.com/j/31E384E686"
 },
 {
 "title": "Intern",

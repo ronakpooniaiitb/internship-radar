@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29 07:51 IST",
+ "updated": "2026-11-29 19:49 IST",
  "count": 4,
- "scanned_postings": 12846,
- "sources_ok": 165,
+ "scanned_postings": 12724,
+ "sources_ok": 117,
  "sources_total": 388,
  "jobs": [
   {
@@ -77,6 +77,294 @@
   }
  ],
  "health": [
+  {
+   "source": "https://apply.workable.com/lokal-app",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/lokal-app?details=true",
+   "seconds": 0.1
+  },
+  {
+   "source": "https://apply.workable.com/proarch-3",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/proarch-3?details=true",
+   "seconds": 0.1
+  },
+  {
+   "source": "https://apply.workable.com/unosecur",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/unosecur?details=true",
+   "seconds": 0.1
+  },
+  {
+   "source": "https://apply.workable.com/huggingface",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/huggingface?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "PhonePe (https://apply.workable.com/phonepe)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/phonepe?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Zomato (https://apply.workable.com/zomato)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/zomato?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Swiggy (https://apply.workable.com/swiggy)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/swiggy?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Zepto (https://apply.workable.com/zepto)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/zepto?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Blinkit (https://apply.workable.com/blinkit)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/blinkit?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Flipkart (https://apply.workable.com/flipkart)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/flipkart?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Myntra (https://apply.workable.com/myntra)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/myntra?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Nykaa (https://apply.workable.com/nykaa)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/nykaa?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Ola (https://apply.workable.com/ola)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/ola?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Rapido (https://apply.workable.com/rapido)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/rapido?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Uber India (https://apply.workable.com/uber-india)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/uber-india?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Dream11 (https://apply.workable.com/dream11)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/dream11?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "upGrad (https://apply.workable.com/upgrad)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/upgrad?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "MPL (https://apply.workable.com/mpl)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/mpl?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Unacademy (https://apply.workable.com/unacademy)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/unacademy?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "PhysicsWallah (https://apply.workable.com/physicswallah)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/physicswallah?details=tru",
+   "seconds": 0.0
+  },
+  {
+   "source": "InterviewBit (https://apply.workable.com/interviewbit)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/interviewbit?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Vedantu (https://apply.workable.com/vedantu)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/vedantu?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Spinny (https://apply.workable.com/spinny)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/spinny?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "OYO (https://apply.workable.com/oyo)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/oyo?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Cars24 (https://apply.workable.com/cars24)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/cars24?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Country Delight (https://apply.workable.com/country-delight)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/country-delight?details=t",
+   "seconds": 0.0
+  },
+  {
+   "source": "EaseMyTrip (https://apply.workable.com/easemytrip)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/easemytrip?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Urban Company (https://apply.workable.com/urban-company)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/urban-company?details=tru",
+   "seconds": 0.0
+  },
+  {
+   "source": "BigBasket (https://apply.workable.com/bigbasket)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/bigbasket?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Dunzo (https://apply.workable.com/dunzo)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/dunzo?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Delhivery (https://apply.workable.com/delhivery)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/delhivery?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Shadowfax (https://apply.workable.com/shadowfax)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/shadowfax?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "MakeMyTrip (https://apply.workable.com/makemytrip)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/makemytrip?details=true",
+   "seconds": 0.1
+  },
+  {
+   "source": "Udaan (https://apply.workable.com/udaan)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/udaan?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Simplilearn (https://apply.workable.com/simplilearn)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/simplilearn?details=true",
+   "seconds": 0.1
+  },
+  {
+   "source": "Rivigo (https://apply.workable.com/rivigo)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/rivigo?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Mamaearth (https://apply.workable.com/mamaearth)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/mamaearth?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Jumbotail (https://apply.workable.com/jumbotail)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/jumbotail?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Pepperfry (https://apply.workable.com/pepperfry)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/pepperfry?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "NoBroker (https://apply.workable.com/nobroker)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/nobroker?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Lenskart (https://apply.workable.com/lenskart)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/lenskart?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Livspace (https://apply.workable.com/livspace)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/livspace?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "HealthifyMe (https://apply.workable.com/healthifyme)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/healthifyme?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Tata 1mg (https://apply.workable.com/tata-1mg)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/tata-1mg?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Square Yards (https://apply.workable.com/squareyards)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/squareyards?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Cult.fit (https://apply.workable.com/cultfit)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/cultfit?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Practo (https://apply.workable.com/practo)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/practo?details=true",
+   "seconds": 0.0
+  },
+  {
+   "source": "Pristyn Care (https://apply.workable.com/pristyncare)",
+   "postings": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/pristyncare?details=true",
+   "seconds": 0.0
+  },
   {
    "source": "Dream Sports",
    "postings": 0,
@@ -1422,19 +1710,13 @@
    "seconds": 0.1
   },
   {
-   "source": "https://apply.workable.com/unosecur",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "https://jobs.ashbyhq.com/deel",
+   "source": "https://boards.greenhouse.io/remotecom",
    "postings": 0,
    "error": null,
    "seconds": 0.0
   },
   {
-   "source": "https://boards.greenhouse.io/remotecom",
+   "source": "https://jobs.ashbyhq.com/deel",
    "postings": 0,
    "error": null,
    "seconds": 0.0
@@ -1446,286 +1728,22 @@
    "seconds": 0.0
   },
   {
-   "source": "PhonePe (https://apply.workable.com/phonepe)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Zomato (https://apply.workable.com/zomato)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
    "source": "https://jobs.smartrecruiters.com/Visa",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Swiggy (https://apply.workable.com/swiggy)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Zepto (https://apply.workable.com/zepto)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Blinkit (https://apply.workable.com/blinkit)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Ola (https://apply.workable.com/ola)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Myntra (https://apply.workable.com/myntra)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Rapido (https://apply.workable.com/rapido)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Uber India (https://apply.workable.com/uber-india)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Flipkart (https://apply.workable.com/flipkart)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Nykaa (https://apply.workable.com/nykaa)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "MPL (https://apply.workable.com/mpl)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "upGrad (https://apply.workable.com/upgrad)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Vedantu (https://apply.workable.com/vedantu)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "PhysicsWallah (https://apply.workable.com/physicswallah)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "InterviewBit (https://apply.workable.com/interviewbit)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Dream11 (https://apply.workable.com/dream11)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Simplilearn (https://apply.workable.com/simplilearn)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Unacademy (https://apply.workable.com/unacademy)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Cars24 (https://apply.workable.com/cars24)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Spinny (https://apply.workable.com/spinny)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "OYO (https://apply.workable.com/oyo)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "MakeMyTrip (https://apply.workable.com/makemytrip)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "Scaler (https://jobs.ashbyhq.com/scaler)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Dunzo (https://apply.workable.com/dunzo)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Delhivery (https://apply.workable.com/delhivery)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "EaseMyTrip (https://apply.workable.com/easemytrip)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Rivigo (https://apply.workable.com/rivigo)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Country Delight (https://apply.workable.com/country-delight)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Shadowfax (https://apply.workable.com/shadowfax)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "BigBasket (https://apply.workable.com/bigbasket)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Urban Company (https://apply.workable.com/urban-company)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Mamaearth (https://apply.workable.com/mamaearth)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Udaan (https://apply.workable.com/udaan)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Tata 1mg (https://apply.workable.com/tata-1mg)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Livspace (https://apply.workable.com/livspace)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Practo (https://apply.workable.com/practo)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "NoBroker (https://apply.workable.com/nobroker)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Square Yards (https://apply.workable.com/squareyards)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Zolo (https://boards.greenhouse.io/zolo)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Pepperfry (https://apply.workable.com/pepperfry)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Pristyn Care (https://apply.workable.com/pristyncare)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Jumbotail (https://apply.workable.com/jumbotail)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "HealthifyMe (https://apply.workable.com/healthifyme)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Cult.fit (https://apply.workable.com/cultfit)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Lenskart (https://apply.workable.com/lenskart)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
+   "seconds": 0.0
   },
   {
    "source": "Freshworks (https://jobs.lever.co/freshworks)",
@@ -1749,13 +1767,13 @@
    "source": "SurveyMonkey (https://boards.greenhouse.io/surveymonkey)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Handshake (https://boards.greenhouse.io/handshake)",
    "postings": 0,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "source": "Ramp (https://boards.greenhouse.io/ramp)",
@@ -1767,7 +1785,7 @@
    "source": "Remote (https://boards.greenhouse.io/remote)",
    "postings": 2,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Udemy (https://boards.greenhouse.io/udemy)",
@@ -1791,7 +1809,7 @@
    "source": "Navi (https://jobs.ashbyhq.com/navi)",
    "postings": 4,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Calendly (https://boards.greenhouse.io/calendly)",
@@ -1809,7 +1827,7 @@
    "source": "Khan Academy (https://boards.greenhouse.io/khanacademy)",
    "postings": 5,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Typeform (https://boards.greenhouse.io/typeform)",
@@ -1821,7 +1839,7 @@
    "source": "Ditto (https://jobs.ashbyhq.com/ditto)",
    "postings": 7,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.0
   },
   {
    "source": "Airtable (https://boards.greenhouse.io/airtable)",
@@ -1836,16 +1854,16 @@
    "seconds": 0.1
   },
   {
-   "source": "Groww (https://boards.greenhouse.io/groww)",
+   "source": "https://boards.greenhouse.io/safariai",
    "postings": 9,
    "error": null,
    "seconds": 0.1
   },
   {
-   "source": "https://boards.greenhouse.io/safariai",
+   "source": "Groww (https://boards.greenhouse.io/groww)",
    "postings": 9,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "https://jobs.ashbyhq.com/bolna",
@@ -1854,28 +1872,22 @@
    "seconds": 0.1
   },
   {
-   "source": "https://jobs.lever.co/fi",
+   "source": "https://jobs.ashbyhq.com/posthog",
    "postings": 9,
    "error": null,
-   "seconds": 0.4
-  },
-  {
-   "source": "https://apply.workable.com/huggingface",
-   "postings": 9,
-   "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "https://jobs.ashbyhq.com/zapier",
    "postings": 9,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
-   "source": "https://jobs.ashbyhq.com/posthog",
+   "source": "https://jobs.lever.co/fi",
    "postings": 9,
    "error": null,
-   "seconds": 0.0
+   "seconds": 1.0
   },
   {
    "source": "https://boards.greenhouse.io/observeai",
@@ -1887,13 +1899,13 @@
    "source": "CRED (https://jobs.lever.co/cred)",
    "postings": 10,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "source": "SpotDraft (https://jobs.ashbyhq.com/spotdraft)",
    "postings": 11,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Consensys (https://boards.greenhouse.io/consensys)",
@@ -1911,13 +1923,13 @@
    "source": "Outreach (https://jobs.lever.co/outreach)",
    "postings": 15,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "source": "MindTickle (https://jobs.lever.co/mindtickle)",
    "postings": 17,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "Wise (https://boards.greenhouse.io/wise)",
@@ -1935,13 +1947,13 @@
    "source": "https://boards.greenhouse.io/glance",
    "postings": 21,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "https://jobs.ashbyhq.com/multiverse",
    "postings": 21,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "Truefoundry (https://boards.greenhouse.io/truefoundry)",
@@ -1953,31 +1965,25 @@
    "source": "Pendo (https://boards.greenhouse.io/pendo)",
    "postings": 21,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   {
    "source": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
    "postings": 23,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Toptal (https://jobs.lever.co/toptal)",
    "postings": 23,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.8
   },
   {
    "source": "Druva (https://boards.greenhouse.io/druva)",
    "postings": 24,
    "error": null,
-   "seconds": 0.4
-  },
-  {
-   "source": "https://apply.workable.com/proarch-3",
-   "postings": 26,
-   "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "Attentive (https://boards.greenhouse.io/attentive)",
@@ -1989,43 +1995,43 @@
    "source": "https://jobs.ashbyhq.com/composio",
    "postings": 30,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "https://jobs.ashbyhq.com/linear",
    "postings": 30,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "https://boards.greenhouse.io/discord",
    "postings": 30,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "source": "Turing (https://boards.greenhouse.io/turing)",
    "postings": 31,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.7
   },
   {
    "source": "Remotive",
    "postings": 32,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "source": "https://jobs.smartrecruiters.com/Canva",
    "postings": 33,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "Coursera (https://boards.greenhouse.io/coursera)",
    "postings": 34,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.7
   },
   {
    "source": "https://jobs.ashbyhq.com/sarvam",
@@ -2037,7 +2043,7 @@
    "source": "https://jobs.ashbyhq.com/replit",
    "postings": 38,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Zeta (https://jobs.lever.co/zeta)",
@@ -2049,109 +2055,109 @@
    "source": "Himalayas",
    "postings": 40,
    "error": null,
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "source": "Mixpanel (https://boards.greenhouse.io/mixpanel)",
    "postings": 41,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.6
   },
   {
    "source": "Hevo Data (https://jobs.lever.co/hevodata)",
    "postings": 42,
    "error": null,
-   "seconds": 1.3
+   "seconds": 0.3
   },
   {
    "source": "Sigmoid (https://boards.greenhouse.io/sigmoid)",
    "postings": 43,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "Apollo.io (https://boards.greenhouse.io/apolloio)",
    "postings": 45,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.7
   },
   {
    "source": "Zenoti (https://boards.greenhouse.io/zenoti)",
    "postings": 49,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "https://boards.greenhouse.io/dropbox",
    "postings": 51,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "source": "Duolingo (https://boards.greenhouse.io/duolingo)",
    "postings": 54,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.1
   },
   {
    "source": "Monzo (https://boards.greenhouse.io/monzo)",
    "postings": 55,
    "error": null,
-   "seconds": 0.2
+   "seconds": 1.0
   },
   {
    "source": "https://boards.greenhouse.io/landor",
    "postings": 58,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "https://jobs.lever.co/weekdayworks",
    "postings": 60,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "source": "https://boards.greenhouse.io/inmobi",
    "postings": 63,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "Meesho (https://jobs.lever.co/meesho)",
    "postings": 63,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "source": "Mercury (https://boards.greenhouse.io/mercury)",
    "postings": 67,
    "error": null,
-   "seconds": 0.3
-  },
-  {
-   "source": "Arbeitnow",
-   "postings": 67,
-   "error": null,
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "source": "Faire (https://boards.greenhouse.io/faire)",
    "postings": 71,
    "error": null,
-   "seconds": 0.3
+   "seconds": 1.2
+  },
+  {
+   "source": "Arbeitnow",
+   "postings": 71,
+   "error": null,
+   "seconds": 1.9
   },
   {
    "source": "https://jobs.ashbyhq.com/lovable",
    "postings": 78,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "Together AI (https://boards.greenhouse.io/togetherai)",
    "postings": 80,
    "error": null,
-   "seconds": 0.1
+   "seconds": 1.1
   },
   {
    "source": "https://jobs.ashbyhq.com/supabase",
@@ -2160,70 +2166,64 @@
    "seconds": 0.1
   },
   {
-   "source": "Gusto (https://boards.greenhouse.io/gusto)",
-   "postings": 85,
-   "error": null,
-   "seconds": 0.3
-  },
-  {
    "source": "Vercel (https://boards.greenhouse.io/vercel)",
    "postings": 85,
    "error": null,
-   "seconds": 0.2
+   "seconds": 1.0
   },
   {
-   "source": "https://apply.workable.com/lokal-app",
-   "postings": 90,
+   "source": "Gusto (https://boards.greenhouse.io/gusto)",
+   "postings": 85,
    "error": null,
-   "seconds": 0.3
+   "seconds": 1.7
   },
   {
    "source": "https://jobs.lever.co/spotify",
    "postings": 98,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.7
   },
   {
    "source": "Jobicy",
    "postings": 100,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "source": "RemoteOK",
    "postings": 100,
    "error": null,
-   "seconds": 0.6
+   "seconds": 1.1
   },
   {
    "source": "We Work Remotely",
    "postings": 100,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "source": "https://jobs.ashbyhq.com/decagon",
    "postings": 101,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "https://jobs.ashbyhq.com/mercor",
    "postings": 107,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   {
    "source": "https://jobs.ashbyhq.com/elevenlabs",
    "postings": 109,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "https://boards.greenhouse.io/twilio",
    "postings": 114,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "source": "https://jobs.smartrecruiters.com/Freshworks",
@@ -2235,31 +2235,31 @@
    "source": "https://jobs.ashbyhq.com/cohere",
    "postings": 121,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "Klaviyo (https://boards.greenhouse.io/klaviyo)",
    "postings": 124,
    "error": null,
-   "seconds": 0.4
+   "seconds": 1.9
   },
   {
    "source": "STAGE (https://boards.greenhouse.io/stage)",
    "postings": 127,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "source": "Intercom (https://boards.greenhouse.io/intercom)",
    "postings": 135,
    "error": null,
-   "seconds": 0.5
+   "seconds": 2.1
   },
   {
    "source": "Figma (https://boards.greenhouse.io/figma)",
    "postings": 140,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.3
   },
   {
    "source": "https://boards.greenhouse.io/reddit",
@@ -2271,55 +2271,55 @@
    "source": "https://jobs.ashbyhq.com/perplexity",
    "postings": 150,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "Scale AI (https://boards.greenhouse.io/scaleai)",
    "postings": 158,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "https://boards.greenhouse.io/robinhood",
    "postings": 162,
    "error": null,
-   "seconds": 1.1
+   "seconds": 0.9
   },
   {
    "source": "https://jobs.ashbyhq.com/notion",
    "postings": 174,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.6
   },
   {
    "source": "https://jobs.ashbyhq.com/ramp",
    "postings": 183,
    "error": null,
-   "seconds": 1.1
+   "seconds": 0.6
   },
   {
    "source": "https://jobs.lever.co/paytm",
    "postings": 198,
    "error": null,
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "source": "https://boards.greenhouse.io/airbnb",
    "postings": 200,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.6
   },
   {
    "source": "Sezzle (https://boards.greenhouse.io/sezzle)",
    "postings": 223,
    "error": null,
-   "seconds": 0.7
+   "seconds": 2.5
   },
   {
    "source": "Rubrik (https://boards.greenhouse.io/rubrik)",
-   "postings": 231,
+   "postings": 234,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.8
   },
   {
    "source": "https://boards.greenhouse.io/gitlab",
@@ -2335,15 +2335,15 @@
   },
   {
    "source": "Brex (https://boards.greenhouse.io/brex)",
-   "postings": 266,
+   "postings": 262,
    "error": null,
-   "seconds": 0.7
+   "seconds": 1.2
   },
   {
    "source": "https://jobs.lever.co/palantir",
    "postings": 305,
    "error": null,
-   "seconds": 0.6
+   "seconds": 3.2
   },
   {
    "source": "https://boards.greenhouse.io/canonical",
@@ -2355,55 +2355,55 @@
    "source": "https://jobs.ashbyhq.com/harvey",
    "postings": 387,
    "error": null,
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "source": "https://boards.greenhouse.io/datadog",
    "postings": 392,
    "error": null,
-   "seconds": 1.2
+   "seconds": 3.0
   },
   {
    "source": "https://boards.greenhouse.io/mongodb",
    "postings": 424,
    "error": null,
-   "seconds": 0.9
+   "seconds": 3.3
   },
   {
    "source": "https://boards.greenhouse.io/cloudflare",
    "postings": 532,
    "error": null,
-   "seconds": 2.0
+   "seconds": 5.2
   },
   {
    "source": "https://boards.greenhouse.io/anthropic",
    "postings": 634,
    "error": null,
-   "seconds": 1.0
+   "seconds": 5.1
   },
   {
    "source": "https://boards.greenhouse.io/stripe",
    "postings": 771,
    "error": null,
-   "seconds": 1.8
+   "seconds": 3.0
   },
   {
    "source": "https://jobs.ashbyhq.com/openai",
    "postings": 876,
    "error": null,
-   "seconds": 0.4
+   "seconds": 4.7
   },
   {
    "source": "https://boards.greenhouse.io/databricks",
    "postings": 889,
    "error": null,
-   "seconds": 1.0
+   "seconds": 3.4
   },
   {
    "source": "https://jobs.smartrecruiters.com/ServiceNow",
    "postings": 968,
    "error": null,
-   "seconds": 2.4
+   "seconds": 3.9
   }
  ]
 }
