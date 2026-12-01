@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01 08:51 IST",
-"count": 358,
+"updated": "2026-12-01 21:03 IST",
+"count": 373,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -25,6 +25,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Audit",
 "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432"
+},
+{
+"title": "Internal Audit Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Chicago, IL; Menlo Park, CA",
+"source": "Greenhouse",
+"why": "excluded word: Audit",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547"
 },
 {
 "title": "Internship - Search Backend Infra Engineer",
@@ -275,14 +283,6 @@
 "url": "https://jobs.ashbyhq.com/composio/eea3c0be-8589-4e3d-a684-de29a9eada0d"
 },
 {
-"title": "Intern- HR Onboarding",
-"company": "paytm",
-"location": "Noida, Uttar Pradesh",
-"source": "Lever",
-"why": "excluded word: HR",
-"url": "https://jobs.lever.co/paytm/0ecd9d93-e4f3-4dd0-a22e-852fec9b6e02"
-},
-{
 "title": "Human Resources (HR) Intern (Paid - India/Remote)",
 "company": "Peakflo",
 "location": "India",
@@ -299,12 +299,28 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6229823003"
 },
 {
-"title": "Legal Intern (Summer 2027)",
-"company": "Muon Space",
+"title": "Legal Intern, Tax",
+"company": "Airbnb",
 "location": "United States",
-"source": "Himalayas",
+"source": "Greenhouse",
 "why": "excluded word: Legal",
-"url": "https://himalayas.app/companies/muon-space/jobs/legal-intern-summer-2027?utm_source=api"
+"url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
+},
+{
+"title": "Corporate and Commercial Legal Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Washington, DC",
+"source": "Greenhouse",
+"why": "excluded word: Legal",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840"
+},
+{
+"title": "Crypto Legal Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Washington, DC",
+"source": "Greenhouse",
+"why": "excluded word: Legal",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792"
 },
 {
 "title": "Legal Intern (Practicante / Becario de Derecho)",
@@ -421,18 +437,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -525,18 +541,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Recruitment Coordinator Intern",
@@ -585,6 +601,14 @@
 "source": "Lever",
 "why": "excluded word: Security",
 "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb"
+},
+{
+"title": "Enterprise Security Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Menlo Park, CA",
+"source": "Greenhouse",
+"why": "excluded word: Security",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
 },
 {
 "title": "Security Software Engineer Intern",
@@ -685,18 +709,18 @@
 {
 "title": "Software Engineer Intern",
 "company": "Coinbase",
-"location": "Hybrid - San Francisco, CA",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
-},
-{
-"title": "Software Engineer Intern",
-"company": "Coinbase",
 "location": "Hybrid - Singapore",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873"
+},
+{
+"title": "Software Engineer Intern",
+"company": "Coinbase",
+"location": "Hybrid - San Francisco, CA",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
 },
 {
 "title": "Software Engineering Intern (2027)",
@@ -1187,12 +1211,12 @@
 "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9"
 },
 {
-"title": "Software Engineer (CPD) - Winter Intern",
-"company": "Rubrik Job Board",
-"location": "Bangalore",
+"title": "Software Engineering Intern, iOS (Summer 2027)",
+"company": "Robinhood",
+"location": "Menlo Park, CA",
 "source": "Greenhouse",
 "why": "excluded word: Software",
-"url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
+"url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
 },
 {
 "title": "Software Engineer (UI) - Winter Intern",
@@ -1245,18 +1269,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1269,18 +1293,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1323,6 +1347,14 @@
 "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
 },
 {
+"title": "Talent Acquisition Intern",
+"company": "paytm",
+"location": "Gurugram, Haryana",
+"source": "Lever",
+"why": "excluded word: Talent",
+"url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
+},
+{
 "title": "Talent Acquisition Intern - Bangalore",
 "company": "paytm",
 "location": "Bangalore, Karnataka",
@@ -1339,12 +1371,28 @@
 "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
 },
 {
+"title": "Talent Acquisition Intern - Noida",
+"company": "paytm",
+"location": "Noida, Uttar Pradesh",
+"source": "Lever",
+"why": "excluded word: Talent",
+"url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18"
+},
+{
 "title": "Talent Acquisition Intern- Product  hiring",
 "company": "paytm",
 "location": "Noida, Uttar Pradesh",
 "source": "Lever",
 "why": "excluded word: Talent",
 "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1"
+},
+{
+"title": "RoX Student Talent Pool: Werkstudent/in oder Praktikant/in (m/w/d) für Digital Health Projekt (Remote/Berlin)",
+"company": "RoX Health",
+"location": "Homeoffice",
+"source": "Arbeitnow",
+"why": "excluded word: Talent",
+"url": "https://www.arbeitnow.com/jobs/companies/rox-health/rox-student-talent-pool-werkstudent-in-oder-praktikant-in-fur-digital-health-projekt-remote-berlin-239842"
 },
 {
 "title": "Talent Acquisition Intern (Practicante de Talento Humano)",
@@ -1361,14 +1409,6 @@
 "source": "Himalayas",
 "why": "excluded word: Talent",
 "url": "https://himalayas.app/companies/syncvr-medical/jobs/talent-recruitment-internship?utm_source=api"
-},
-{
-"title": "Talent & Recruitment Internship",
-"company": "SyncVR Medical B.V. / GmbH / ApS / Ltd.",
-"location": "Utrecht",
-"source": "Arbeitnow",
-"why": "excluded word: Talent",
-"url": "https://www.arbeitnow.nl/jobs/companies/syncvr-medical-bv-gmbh-aps-ltd/talent-recruitment-internship-utrecht-158027"
 },
 {
 "title": "Tax Information Reporting Intern",
@@ -1521,6 +1561,22 @@
 "source": "Lever",
 "why": "on-site outside India",
 "url": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e"
+},
+{
+"title": "Corporate Treasury Operations Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY; Washington, DC",
+"source": "Greenhouse",
+"why": "on-site outside India",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835"
+},
+{
+"title": "Finance and Strategy Intern",
+"company": "Robinhood",
+"location": "Menlo Park, CA; New York, NY",
+"source": "Greenhouse",
+"why": "on-site outside India",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830"
 },
 {
 "title": "Product Management Intern (MSP), Summer 2027",
@@ -2187,14 +2243,6 @@
 "url": "https://himalayas.app/companies/in-vr/jobs/communications-and-marketing-intern-1192763488?utm_source=api"
 },
 {
-"title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
-"company": "IndieKidz GmbH",
-"location": "Berlin",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857"
-},
-{
 "title": "Internship",
 "company": "Jasya Consultancy",
 "location": "India",
@@ -2427,12 +2475,68 @@
 "url": "https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c"
 },
 {
+"title": "Capital Markets Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892"
+},
+{
 "title": "Corporate Finance Intern (Summer 2027)",
 "company": "Robinhood",
 "location": "New York, NY",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464"
+},
+{
+"title": "Corporate Systems Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Menlo Park, CA",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
+},
+{
+"title": "Crypto Compliance Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058"
+},
+{
+"title": "Enterprise Risk Management Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Washington, DC",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861"
+},
+{
+"title": "External Affairs Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY; Washington, DC",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292"
+},
+{
+"title": "Government Affairs Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Washington, DC",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762"
+},
+{
+"title": "Investor Relations Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891"
 },
 {
 "title": "People Partner Intern (Summer 2027)",
@@ -2443,12 +2547,20 @@
 "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614"
 },
 {
-"title": "ENG Project/ Program - Intern",
-"company": "Rubrik Job Board",
-"location": "Bangalore",
+"title": "Product Design Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514"
+"url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644"
+},
+{
+"title": "Product Regulatory and Privacy Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "New York, NY; Washington, DC",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091"
 },
 {
 "title": "Payroll Industrial Trainee",
@@ -2731,12 +2843,28 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8012023003"
 },
 {
+"title": "Product Data Intern",
+"company": "Sezzle",
+"location": "Anywhere in the World",
+"source": "We Work Remotely",
+"why": "role not in your list",
+"url": "https://weworkremotely.com/remote-jobs/sezzle-product-data-intern"
+},
+{
 "title": "Marketing Internship - Content Creation (6 Months Internship)",
 "company": "Simplygood",
 "location": "Singapore",
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/simplygood/jobs/marketing-internship-content-creation-6-months-internship?utm_source=api"
+},
+{
+"title": "KIP Spring 2027 - Programs Outreach Intern - Foundation for Economic Education",
+"company": "Stand Together",
+"location": "United States",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/stand-together/jobs/kip-spring-2027-programs-outreach-intern-foundation-for-economic-education?utm_source=api"
 },
 {
 "title": "Data Analyst, Intern",
@@ -2757,18 +2885,18 @@
 {
 "title": "Product Design Intern",
 "company": "Stripe",
-"location": "San Francisco, Seattle, New York City",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332681"
-},
-{
-"title": "Product Design Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "San Francisco, Seattle, New York City",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332681"
 },
 {
 "title": "Communications Intern",
@@ -2793,14 +2921,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/tinymind-labs/jobs/internship?utm_source=api"
-},
-{
-"title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
-"company": "Transreport Limited",
-"location": "London",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002"
 },
 {
 "title": "Praktikant Influencer Marketing (m/w/d)",
