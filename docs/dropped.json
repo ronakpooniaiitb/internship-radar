@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-05 14:38 IST",
-"count": 340,
+"updated": "2026-12-06 02:50 IST",
+"count": 339,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -225,6 +225,14 @@
 "source": "Ashby",
 "why": "excluded word: Fullstack",
 "url": "https://jobs.ashbyhq.com/composio/eea3c0be-8589-4e3d-a684-de29a9eada0d"
+},
+{
+"title": "HR Intern: Support Refugee Application Process – Afghanistan",
+"company": "Relief International",
+"location": "United States",
+"source": "Himalayas",
+"why": "excluded word: HR",
+"url": "https://himalayas.app/companies/relief-international/jobs/hr-intern-support-refugee-application-process-afghanistan?utm_source=api"
 },
 {
 "title": "Human Resources (HR) Intern (Paid - India/Remote)",
@@ -2067,14 +2075,6 @@
 "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
 },
 {
-"title": "Switchboard Intern",
-"company": "International Rescue Committee",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/international-rescue-committee/jobs/switchboard-intern?utm_source=api"
-},
-{
 "title": "People Experience Intern",
 "company": "InterNations",
 "location": "Germany",
@@ -2161,14 +2161,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
-},
-{
-"title": "React Native-Intern",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "role not in your list",
-"url": "https://apply.workable.com/j/F22BE8359C"
 },
 {
 "title": "Intern",
