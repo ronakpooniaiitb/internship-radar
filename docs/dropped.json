@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-05 03:01 IST",
-"count": 343,
+"updated": "2026-12-05 14:38 IST",
+"count": 340,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -33,14 +33,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Audit",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547"
-},
-{
-"title": "Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer for AI SaaS",
-"company": "IndieKidz GmbH",
-"location": "Berlin",
-"source": "Arbeitnow",
-"why": "excluded word: Backend",
-"url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037"
 },
 {
 "title": "Internship - Search Backend Infra Engineer",
@@ -429,18 +421,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -669,18 +661,18 @@
 {
 "title": "Software Engineer Intern",
 "company": "Coinbase",
-"location": "Hybrid - Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873"
-},
-{
-"title": "Software Engineer Intern",
-"company": "Coinbase",
 "location": "Hybrid - San Francisco, CA",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
+},
+{
+"title": "Software Engineer Intern",
+"company": "Coinbase",
+"location": "Hybrid - Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873"
 },
 {
 "title": "Software Engineering Intern (2027)",
@@ -1181,18 +1173,18 @@
 {
 "title": "Software Engineering Intern (Summer 2027)",
 "company": "Scale AI",
-"location": "Doha, Qatar",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005"
-},
-{
-"title": "Software Engineering Intern (Summer 2027)",
-"company": "Scale AI",
 "location": "San Francisco, CA",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
+},
+{
+"title": "Software Engineering Intern (Summer 2027)",
+"company": "Scale AI",
+"location": "Doha, Qatar",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005"
 },
 {
 "title": "Software Engineer Intern",
@@ -1459,14 +1451,6 @@
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002"
 },
 {
-"title": "Product Management Intern (Summer 2027)",
-"company": "Databricks",
-"location": "Bellevue, Washington; Mountain View, California; San Francisco, California",
-"source": "Greenhouse",
-"why": "on-site outside India",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002"
-},
-{
 "title": "Strategy Intern",
 "company": "Landor",
 "location": "Shanghai",
@@ -1699,12 +1683,12 @@
 "url": "https://himalayas.app/companies/in-vr/jobs/business-development-intern-5706658965?utm_source=api"
 },
 {
-"title": "Sales & Business Development Intern",
-"company": "IN-VR",
-"location": "Brazil",
+"title": "Intern – Partnerships",
+"company": "International Paralympic Committee",
+"location": "Canada",
 "source": "Himalayas",
 "why": "remote, but only for another region",
-"url": "https://himalayas.app/companies/in-vr/jobs/sales-business-development-intern?utm_source=api"
+"url": "https://himalayas.app/companies/international-paralympic-committee/jobs/intern-partnerships?utm_source=api"
 },
 {
 "title": "HUCA901: Internship Program Manager",
@@ -2083,6 +2067,14 @@
 "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
 },
 {
+"title": "Switchboard Intern",
+"company": "International Rescue Committee",
+"location": "United States",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/international-rescue-committee/jobs/switchboard-intern?utm_source=api"
+},
+{
 "title": "People Experience Intern",
 "company": "InterNations",
 "location": "Germany",
@@ -2273,14 +2265,6 @@
 "source": "Lever",
 "why": "role not in your list",
 "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
-},
-{
-"title": "Organic Search (SEO & Content Marketing) Intern, Fall 2025",
-"company": "Power Digital Marketing",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/power-digital-marketing/jobs/organic-search-seo-content-marketing-intern-fall-2025?utm_source=api"
 },
 {
 "title": "Zoho Agentic AI Internship Program",
@@ -2689,14 +2673,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/tinymind-labs/jobs/internship?utm_source=api"
-},
-{
-"title": "Praktikum Influencer Marketing (m/w/d)",
-"company": "Tretmann",
-"location": "Berlin",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.com/jobs/companies/tretmann/praktikum-influencer-marketing-berlin-21555"
 },
 {
 "title": "DoD SkillBridge - IT/Cybersecurity SkillBridge Internship​",
