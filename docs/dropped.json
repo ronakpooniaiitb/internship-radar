@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-06 14:24 IST",
-"count": 339,
+"updated": "2026-12-07 02:51 IST",
+"count": 341,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -405,18 +405,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -509,18 +509,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Recruitment Coordinator Intern",
@@ -1221,18 +1221,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "London",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130867"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "Singapore",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130883"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "London",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130867"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1245,18 +1245,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1691,20 +1691,20 @@
 "url": "https://himalayas.app/companies/in-vr/jobs/business-development-intern-5706658965?utm_source=api"
 },
 {
-"title": "Intern – Partnerships",
-"company": "International Paralympic Committee",
-"location": "Canada",
-"source": "Himalayas",
-"why": "remote, but only for another region",
-"url": "https://himalayas.app/companies/international-paralympic-committee/jobs/intern-partnerships?utm_source=api"
-},
-{
 "title": "HUCA901: Internship Program Manager",
 "company": "JerseySTEM",
 "location": "United States",
 "source": "Himalayas",
 "why": "remote, but only for another region",
 "url": "https://himalayas.app/companies/jerseystem/jobs/huca901-internship-program-manager?utm_source=api"
+},
+{
+"title": "Founders Associate Intern | Summer 2027",
+"company": "Melotech",
+"location": "Germany,  UK,  USA",
+"source": "Jobicy",
+"why": "remote, but only for another region",
+"url": "https://jobicy.com/jobs/167699-founders-associate-intern-summer-2027"
 },
 {
 "title": "Risk Strategy Intern",
@@ -2163,6 +2163,22 @@
 "url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
 },
 {
+"title": "Entrepreneur in Residence (Intern)",
+"company": "Melotech",
+"location": "Germany,  UK,  USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/167712-entrepreneur-in-residence-intern"
+},
+{
+"title": "Intern",
+"company": "Mendelia",
+"location": "United States",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/mendelia/jobs/intern?utm_source=api"
+},
+{
 "title": "Research Intern",
 "company": "mercor",
 "location": "San Francisco",
@@ -2217,6 +2233,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8346144"
+},
+{
+"title": "Psychology Internship Supervisors – Remote",
+"company": "MQ Health",
+"location": "Australia",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/mq-health/jobs/psychology-internship-supervisors-remote?utm_source=api"
 },
 {
 "title": "Product Design Intern (Summer 2027)",
@@ -2613,18 +2637,18 @@
 {
 "title": "Data Analyst, Intern",
 "company": "Stripe",
-"location": "New York, Seattle, South San Francisco HQ",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8194291"
-},
-{
-"title": "Data Analyst, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+},
+{
+"title": "Data Analyst, Intern",
+"company": "Stripe",
+"location": "New York, Seattle, South San Francisco HQ",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8194291"
 },
 {
 "title": "Product Design Intern",
@@ -2665,14 +2689,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/tinymind-labs/jobs/internship?utm_source=api"
-},
-{
-"title": "DoD SkillBridge - IT/Cybersecurity SkillBridge Internship​",
-"company": "Vets2PM",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/vets2pm/jobs/dod-skillbridge-it-cybersecurity-skillbridge-internship?utm_source=api"
 },
 {
 "title": "Data Entry Intern",
