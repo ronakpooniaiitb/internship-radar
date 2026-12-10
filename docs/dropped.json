@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-10 09:47 IST",
-"count": 310,
+"updated": "2026-12-10 20:55 IST",
+"count": 307,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -83,14 +83,6 @@
 "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002"
 },
 {
-"title": "Product Designer, Thrive Intern",
-"company": "Duolingo",
-"location": "Pittsburgh, PA",
-"source": "Greenhouse",
-"why": "excluded word: Designer",
-"url": "https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002"
-},
-{
 "title": "Product Designer, Internship",
 "company": "palantir",
 "location": "New York, NY",
@@ -161,14 +153,6 @@
 "source": "Ashby",
 "why": "excluded word: Engineer",
 "url": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23"
-},
-{
-"title": "Intern - Data Engineering (2027)",
-"company": "Lokal App",
-"location": "Bengaluru, Karnataka, India",
-"source": "Workable",
-"why": "excluded word: Engineer",
-"url": "https://apply.workable.com/j/31D229996F"
 },
 {
 "title": "Research Engineer Intern - Environments, Data and Post-Training",
@@ -299,6 +283,14 @@
 "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
 },
 {
+"title": "Legal Fellowship",
+"company": "Center for International Environmental Law (CIEL)",
+"location": "Switzerland | United States",
+"source": "Himalayas",
+"why": "excluded word: Legal",
+"url": "https://himalayas.app/companies/center-for-international-environmental-law-ciel/jobs/legal-fellowship-5322647446?utm_source=api"
+},
+{
 "title": "Legal Intern (Summer 2027)",
 "company": "Muon Space",
 "location": "United States",
@@ -405,18 +397,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333074"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333074"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -509,26 +501,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
 },
 {
-"title": "Recruitment Coordinator Intern",
-"company": "e-Careers Limited",
-"location": "United Kingdom",
-"source": "Himalayas",
-"why": "excluded word: Recruit",
-"url": "https://himalayas.app/companies/e-careers-limited/jobs/recruitment-coordinator-intern?utm_source=api"
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Trainee - Recruitment Coordinator",
@@ -1197,18 +1181,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1683,14 +1667,6 @@
 "url": "https://himalayas.app/companies/simplygood/jobs/operations-internship-6-months-internship?utm_source=api"
 },
 {
-"title": "Germany | Working Student in Financial Consulting",
-"company": "True North Partners LLP",
-"location": "Remote job",
-"source": "Arbeitnow",
-"why": "remote, but only for another region",
-"url": "https://www.arbeitnow.com/jobs/companies/true-north-partners-llp/remote-germany-working-student-in-financial-consulting-frankfurt-54356"
-},
-{
 "title": "International Editor (Internship)",
 "company": "A.N. Publishing",
 "location": "United States",
@@ -1899,6 +1875,14 @@
 "url": "https://himalayas.app/companies/dyverse/jobs/search-engine-optimization-intern-spring-2027?utm_source=api"
 },
 {
+"title": "Intern System Administrator (Volunteer)",
+"company": "Edvicon International",
+"location": "India",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/edvicon-international/jobs/intern-system-administrator-volunteer-228093095?utm_source=api"
+},
+{
 "title": "Join our Internship Community",
 "company": "Feedzai",
 "location": "United States",
@@ -1915,14 +1899,6 @@
 "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004"
 },
 {
-"title": "Research Intern - Middle East and North Africa (MENA)",
-"company": "Free the Slaves",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/free-the-slaves/jobs/research-intern-middle-east-and-north-africa-mena?utm_source=api"
-},
-{
 "title": "Internship",
 "company": "Get Engaged",
 "location": "United States",
@@ -1931,12 +1907,28 @@
 "url": "https://himalayas.app/companies/get-engaged/jobs/internship?utm_source=api"
 },
 {
+"title": "Conversion Rate Optimization Intern",
+"company": "Golden Hippo",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/168345-conversion-rate-optimization-intern"
+},
+{
 "title": "Content - Intern",
 "company": "Groww",
 "location": "Bengaluru, India",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
+},
+{
+"title": "Virtual Services Intern",
+"company": "International Rescue Committee",
+"location": "United States",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/international-rescue-committee/jobs/virtual-services-intern?utm_source=api"
 },
 {
 "title": "People Experience Intern",
@@ -1953,14 +1945,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/jasya-consultancy/jobs/internship?utm_source=api"
-},
-{
-"title": "Architectural Intern",
-"company": "Jobs for Humanity",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/jobsforlebanon/jobs/architectural-intern?utm_source=api"
 },
 {
 "title": "Communications Intern",
@@ -2005,18 +1989,18 @@
 {
 "title": "Springboard Internship - Creative 2D",
 "company": "Landor",
-"location": "Mumbai",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
-},
-{
-"title": "Springboard Internship - Creative 2D",
-"company": "Landor",
 "location": "Delhi",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
+},
+{
+"title": "Springboard Internship - Creative 2D",
+"company": "Landor",
+"location": "Mumbai",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
 },
 {
 "title": "Video Editor-Hindi - Intern(Gyan Tv)",
@@ -2121,14 +2105,6 @@
 "source": "Lever",
 "why": "role not in your list",
 "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3"
-},
-{
-"title": "Learning Experience Design Intern",
-"company": "paytm",
-"location": "Noida, Uttar Pradesh",
-"source": "Lever",
-"why": "role not in your list",
-"url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
 },
 {
 "title": "Zoho Agentic AI Internship Program",
@@ -2275,6 +2251,14 @@
 "url": "https://himalayas.app/companies/rpm-international-inc/jobs/intern-co-op?utm_source=api"
 },
 {
+"title": "Data & Insights Intern (AMS)",
+"company": "scaler",
+"location": "Amsterdam (Hybrid)",
+"source": "Ashby",
+"why": "role not in your list",
+"url": "https://jobs.ashbyhq.com/scaler/3f15210d-61dd-4962-9eed-3ff7cbabc8ed"
+},
+{
 "title": "Graphic Design Intern",
 "company": "Sezzle",
 "location": "Bogota, Colombia",
@@ -2339,12 +2323,12 @@
 "url": "https://himalayas.app/companies/simplygood/jobs/marketing-internship-content-creation-6-months-internship?utm_source=api"
 },
 {
-"title": "KIP Spring 2027 - Programs Outreach Intern - Foundation for Economic Education",
-"company": "Stand Together",
-"location": "United States",
-"source": "Himalayas",
+"title": "Data Analyst, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://himalayas.app/companies/stand-together/jobs/kip-spring-2027-programs-outreach-intern-foundation-for-economic-education?utm_source=api"
+"url": "https://stripe.com/jobs/search?gh_jid=8194287"
 },
 {
 "title": "Data Analyst, Intern",
@@ -2353,14 +2337,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8194291"
-},
-{
-"title": "Data Analyst, Intern",
-"company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8194287"
 },
 {
 "title": "Product Design Intern",
