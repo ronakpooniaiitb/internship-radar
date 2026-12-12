@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11 21:57 IST",
+"updated": "2026-12-12 12:07 IST",
 "count": 301,
 "dropped": [
 {
@@ -413,18 +413,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -721,14 +721,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134"
-},
-{
-"title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
-"company": "MongoDB",
-"location": "Dublin",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8258279"
 },
 {
 "title": "2027 - Summer Software Engineer Intern, Dublin",
@@ -1141,18 +1133,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1165,18 +1157,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "San Francisco, Seattle, New York City",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8128745"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130805"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "San Francisco, Seattle, New York City",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8128745"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1491,14 +1483,6 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
 },
 {
-"title": "Growth Marketing Intern (Summer 2027)",
-"company": "Together AI",
-"location": "San Francisco",
-"source": "Greenhouse",
-"why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/togetherai/jobs/5270409007"
-},
-{
 "title": "Summer 2027 Intern: Assurant Claims Operations Intern",
 "company": "Assurant",
 "location": "United States",
@@ -1641,14 +1625,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124"
-},
-{
-"title": "Junior Internship Opportunity",
-"company": "Apogee Global RMS",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/apogee-global-rms/jobs/junior-internship-opportunity?utm_source=api"
 },
 {
 "title": "India Intern",
@@ -1795,6 +1771,14 @@
 "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
 },
 {
+"title": "Pflichtpraktikum Online-Marketing",
+"company": "detoxi Health GmbH",
+"location": "Berlin",
+"source": "Arbeitnow",
+"why": "role not in your list",
+"url": "https://www.arbeitnow.com/jobs/companies/detoxi-health-gmbh/pflichtpraktikum-online-marketing-berlin-339312"
+},
+{
 "title": "Global Collections Analyst Intern",
 "company": "Dropbox",
 "location": "Remote - Ireland",
@@ -1841,6 +1825,14 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/edvicon-international/jobs/intern-system-administrator-volunteer-228093095?utm_source=api"
+},
+{
+"title": "Join our Internship Community",
+"company": "Feedzai",
+"location": "United States",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/feedzai/jobs/join-our-internship-community?utm_source=api"
 },
 {
 "title": "Product Design Intern (2027)",
@@ -2153,6 +2145,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220"
+},
+{
+"title": "Financial Reporting Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Menlo Park, CA",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675"
 },
 {
 "title": "Government Affairs Intern (Summer 2027)",
