@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12 21:08 IST",
+"updated": "2026-12-13 10:46 IST",
 "count": 301,
 "dropped": [
 {
@@ -1157,18 +1157,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1627,6 +1627,14 @@
 "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124"
 },
 {
+"title": "Advertising Content Intern",
+"company": "Benzinga",
+"location": "US Only",
+"source": "RemoteOK",
+"why": "role not in your list",
+"url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882"
+},
+{
 "title": "India Intern",
 "company": "BowerGroupAsia",
 "location": "India",
@@ -2059,14 +2067,6 @@
 "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956"
 },
 {
-"title": "Content Marketing Intern",
-"company": "Reedsy",
-"location": "Canada,  France,  Netherlands,  UK,  USA",
-"source": "Jobicy",
-"why": "role not in your list",
-"url": "https://jobicy.com/jobs/161349-content-marketing-intern"
-},
-{
 "title": "Cohort 0",
 "company": "replit",
 "location": "Foster City, CA",
@@ -2293,18 +2293,18 @@
 {
 "title": "Product Design Intern",
 "company": "Stripe",
-"location": "San Francisco, Seattle, New York City",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332681"
-},
-{
-"title": "Product Design Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "San Francisco, Seattle, New York City",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332681"
 },
 {
 "title": "Communications Intern",
