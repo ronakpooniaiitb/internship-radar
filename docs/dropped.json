@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13 19:58 IST",
-"count": 302,
+"updated": "2026-12-14 09:57 IST",
+"count": 300,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -225,6 +225,14 @@
 "source": "Himalayas",
 "why": "excluded word: HR",
 "url": "https://himalayas.app/companies/relief-international/jobs/hr-intern-support-refugee-application-process-afghanistan?utm_source=api"
+},
+{
+"title": "Human Resources (HR) Intern (Paid - India/Remote)",
+"company": "Peakflo",
+"location": "India",
+"source": "Himalayas",
+"why": "excluded word: Human Resources",
+"url": "https://himalayas.app/companies/peakflo/jobs/human-resources-hr-intern-paid-india-remote?utm_source=api"
 },
 {
 "title": "Human Resources Intern (Colombia)",
@@ -513,14 +521,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Sales Development",
 "url": "https://careers.airbnb.com/positions/8372095?gh_jid=8372095"
-},
-{
-"title": "Blockchain Security Expert Intern - AI Track",
-"company": "CertiK",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Security",
-"url": "https://jobicy.com/jobs/152979-blockchain-security-expert-intern-ai-track"
 },
 {
 "title": "Security Engineer Intern",
@@ -1133,18 +1133,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "London",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130867"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "Singapore",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130883"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "London",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130867"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1603,14 +1603,6 @@
 "url": "https://himalayas.app/companies/a-n-publishing/jobs/international-editor-internship-9285103462?utm_source=api"
 },
 {
-"title": "Trader Trainee – Grower Procurement",
-"company": "Agrocorp International",
-"location": "Canada",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/agrocorp-international/jobs/trader-trainee-grower-procurement?utm_source=api"
-},
-{
 "title": "Brand Marketing Intern, France",
 "company": "Airbnb",
 "location": "Paris, France",
@@ -1785,14 +1777,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
-},
-{
-"title": "Pflichtpraktikum Online-Marketing",
-"company": "detoxi Health GmbH",
-"location": "Berlin",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.com/jobs/companies/detoxi-health-gmbh/pflichtpraktikum-online-marketing-berlin-339312"
 },
 {
 "title": "Global Collections Analyst Intern",
