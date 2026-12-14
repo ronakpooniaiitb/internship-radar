@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-14 09:57 IST",
-"count": 300,
+"updated": "2026-12-14 21:11 IST",
+"count": 305,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -123,6 +123,14 @@
 "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5"
 },
 {
+"title": "Web Developer Intern (f/m/d) - voluntary internship, up to 3 months",
+"company": "Millibar Technologies",
+"location": "Berlin",
+"source": "Arbeitnow",
+"why": "excluded word: Developer",
+"url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/web-developer-intern-voluntary-internship-up-to-3-months-berlin-118339"
+},
+{
 "title": "Technical Writer Intern, Developer Experience (Summer 2027)",
 "company": "Together AI",
 "location": "San Francisco",
@@ -185,6 +193,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Engineer",
 "url": "https://www.rubrik.com/company/careers/departments/job.8268237?gh_jid=8268237"
+},
+{
+"title": "GNC and Astrodynamics Engineering Intern (Summer 2027)",
+"company": "Scout Space",
+"location": "USA",
+"source": "Jobicy",
+"why": "excluded word: Engineer",
+"url": "https://jobicy.com/jobs/168896-gnc-and-astrodynamics-engineering-intern-summer-2027"
 },
 {
 "title": "Integration Reliability Engineer Intern, Technical Operations",
@@ -389,18 +405,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333074"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333074"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -469,26 +485,18 @@
 {
 "title": "PhD Data Scientist, Intern",
 "company": "Stripe",
-"location": "New York, Seattle, South San Francisco HQ",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8194283"
-},
-{
-"title": "PhD Data Scientist, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8194285"
 },
 {
-"title": "PhD Machine Learning Engineer, Intern",
+"title": "PhD Data Scientist, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
+"location": "New York, Seattle, South San Francisco HQ",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328662"
+"url": "https://stripe.com/jobs/search?gh_jid=8194283"
 },
 {
 "title": "PhD Machine Learning Engineer, Intern",
@@ -497,6 +505,14 @@
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328664"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328662"
 },
 {
 "title": "Trainee - Recruitment Coordinator",
@@ -1093,18 +1109,18 @@
 {
 "title": "Software Engineering Intern (Summer 2027)",
 "company": "Scale AI",
-"location": "Doha, Qatar",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005"
-},
-{
-"title": "Software Engineering Intern (Summer 2027)",
-"company": "Scale AI",
 "location": "San Francisco, CA",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
+},
+{
+"title": "Software Engineering Intern (Summer 2027)",
+"company": "Scale AI",
+"location": "Doha, Qatar",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005"
 },
 {
 "title": "Software Engineer Intern",
@@ -1157,18 +1173,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1483,6 +1499,14 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
 },
 {
+"title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+"company": "1KOMMA5˚",
+"location": "Berlin",
+"source": "Arbeitnow",
+"why": "remote, but only for another region",
+"url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-186134"
+},
+{
 "title": "Summer 2027 Intern: Assurant Claims Operations Intern",
 "company": "Assurant",
 "location": "United States",
@@ -1633,6 +1657,14 @@
 "source": "RemoteOK",
 "why": "role not in your list",
 "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882"
+},
+{
+"title": "Binance Accelerator Program - Social & Content",
+"company": "Binance",
+"location": "Philippines",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/168994-binance-accelerator-program-social-content"
 },
 {
 "title": "India Intern",
@@ -1907,6 +1939,14 @@
 "url": "https://job-boards.greenhouse.io/landor/jobs/8190084"
 },
 {
+"title": "Music Production & Sound Design Intern (m/w/d)",
+"company": "Landor",
+"location": "Munich",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/landor/jobs/8484634"
+},
+{
 "title": "Springboard Internship - Architecture",
 "company": "Landor",
 "location": "Mumbai",
@@ -1925,18 +1965,18 @@
 {
 "title": "Springboard Internship - Creative 2D",
 "company": "Landor",
-"location": "Mumbai",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
-},
-{
-"title": "Springboard Internship - Creative 2D",
-"company": "Landor",
 "location": "Delhi",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
+},
+{
+"title": "Springboard Internship - Creative 2D",
+"company": "Landor",
+"location": "Mumbai",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
 },
 {
 "title": "Video Editor-Hindi - Intern(Gyan Tv)",
@@ -2269,26 +2309,18 @@
 {
 "title": "Data Analyst, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8194287"
-},
-{
-"title": "Data Analyst, Intern",
-"company": "Stripe",
 "location": "New York, Seattle, South San Francisco HQ",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8194291"
 },
 {
-"title": "Product Design Intern",
+"title": "Data Analyst, Intern",
 "company": "Stripe",
-"location": "San Francisco, Seattle, New York City",
+"location": "Toronto",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332681"
+"url": "https://stripe.com/jobs/search?gh_jid=8194287"
 },
 {
 "title": "Product Design Intern",
@@ -2297,6 +2329,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "San Francisco, Seattle, New York City",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332681"
 },
 {
 "title": "Communications Intern",
