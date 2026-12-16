@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16 12:09 IST",
+"updated": "2026-12-16 17:57 IST",
 "count": 293,
 "dropped": [
 {
@@ -25,6 +25,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Audit",
 "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432"
+},
+{
+"title": "Internal Audit Intern",
+"company": "Panasonic Well",
+"location": "United States",
+"source": "Himalayas",
+"why": "excluded word: Audit",
+"url": "https://himalayas.app/companies/panasonic/jobs/internal-audit-intern?utm_source=api"
 },
 {
 "title": "Internal Audit Intern (Summer 2027)",
@@ -381,18 +389,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -405,18 +413,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -497,14 +505,6 @@
 "source": "Lever",
 "why": "excluded word: Recruit",
 "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c"
-},
-{
-"title": "Research Scientist Intern",
-"company": "Whiterabbit.ai",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Research Scientist",
-"url": "https://jobicy.com/jobs/169166-research-scientist-intern"
 },
 {
 "title": "Sales Development Intern, Services, France",
@@ -653,18 +653,18 @@
 {
 "title": "Software Engineering Intern",
 "company": "Datadog",
-"location": "Paris, France",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
-},
-{
-"title": "Software Engineering Intern",
-"company": "Datadog",
 "location": "Madrid, Spain",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
+},
+{
+"title": "Software Engineering Intern",
+"company": "Datadog",
+"location": "Paris, France",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
 },
 {
 "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -1133,18 +1133,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1195,12 +1195,12 @@
 "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
 },
 {
-"title": "Talent  Acquisition Internship",
+"title": "Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)",
 "company": "paytm",
-"location": "Gurugram, Haryana",
+"location": "Bengaluru, Karnataka",
 "source": "Lever",
 "why": "excluded word: Talent",
-"url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e"
+"url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02"
 },
 {
 "title": "Talent Acquisition Intern",
@@ -1585,14 +1585,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/a-n-publishing/jobs/international-editor-internship-9285103462?utm_source=api"
-},
-{
-"title": "Trader Trainee – Grower Procurement",
-"company": "Agrocorp International",
-"location": "Canada",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/agrocorp-international/jobs/trader-trainee-grower-procurement?utm_source=api"
 },
 {
 "title": "Brand Marketing Intern, France",
@@ -2017,6 +2009,14 @@
 "source": "Lever",
 "why": "role not in your list",
 "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3"
+},
+{
+"title": "Brand and Communications Associate (m/f/d)",
+"company": "Planet A",
+"location": "Berlin",
+"source": "Arbeitnow",
+"why": "role not in your list",
+"url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856"
 },
 {
 "title": "Zoho Agentic AI Internship Program",
