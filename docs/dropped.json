@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-16 01:52 IST",
-"count": 292,
+"updated": "2026-12-16 12:09 IST",
+"count": 293,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -17,14 +17,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Accounting",
 "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8713069002"
-},
-{
-"title": "Internal Audit Analytics Intern",
-"company": "Coinbase",
-"location": "Hybrid - New York, NY",
-"source": "Greenhouse",
-"why": "excluded word: Audit",
-"url": "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238"
 },
 {
 "title": "Internal Audit Intern",
@@ -129,6 +121,14 @@
 "source": "Lever",
 "why": "excluded word: Designer",
 "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5"
+},
+{
+"title": "Compliance Engineer Intern",
+"company": "CertiK",
+"location": "APAC,  Europe",
+"source": "Jobicy",
+"why": "excluded word: Engineer",
+"url": "https://jobicy.com/jobs/153136-compliance-engineer-intern"
 },
 {
 "title": "Analytics Engineer Intern",
@@ -381,18 +381,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333074"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333074"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -405,18 +405,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -477,18 +477,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Trainee - Recruitment Coordinator",
@@ -1109,18 +1109,18 @@
 {
 "title": "Software Engineer Intern",
 "company": "Sezzle",
-"location": "Peru",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003"
-},
-{
-"title": "Software Engineer Intern",
-"company": "Sezzle",
 "location": "Colombia, Remote",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
+},
+{
+"title": "Software Engineer Intern",
+"company": "Sezzle",
+"location": "Peru",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003"
 },
 {
 "title": "High School Internship, Software Engineering (Summer 2027)",
@@ -1491,12 +1491,12 @@
 "url": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109"
 },
 {
-"title": "Product Management Intern",
-"company": "Sezzle",
-"location": "Argentina, Remote",
-"source": "Greenhouse",
+"title": "Growth Marketing Intern (Discovery)",
+"company": "Reedsy",
+"location": "Canada,  France,  Netherlands,  Portugal,  Spain,  UK,  USA",
+"source": "Jobicy",
 "why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
+"url": "https://jobicy.com/jobs/162288-growth-marketing-intern-discovery"
 },
 {
 "title": "Product Management Intern",
@@ -1505,6 +1505,14 @@
 "source": "Greenhouse",
 "why": "remote, but only for another region",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003948003"
+},
+{
+"title": "Product Management Intern",
+"company": "Sezzle",
+"location": "Argentina, Remote",
+"source": "Greenhouse",
+"why": "remote, but only for another region",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
 },
 {
 "title": "Product Management Intern",
@@ -1533,10 +1541,10 @@
 {
 "title": "Product Manager Intern, ShopX(Rewards)",
 "company": "Sezzle",
-"location": "Mexico, Remote",
+"location": "Colombia, Remote",
 "source": "Greenhouse",
 "why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
 },
 {
 "title": "Product Manager Intern, ShopX(Rewards)",
@@ -1549,10 +1557,10 @@
 {
 "title": "Product Manager Intern, ShopX(Rewards)",
 "company": "Sezzle",
-"location": "Colombia, Remote",
+"location": "Mexico, Remote",
 "source": "Greenhouse",
 "why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
 },
 {
 "title": "Marketing Internship - Social Commerce Growth (6 Months Internship)",
@@ -2165,26 +2173,26 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Bogota, Colombia",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
-"location": "Peru",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
 "location": "Brazil",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195951003"
+},
+{
+"title": "Graphic Design Intern",
+"company": "Sezzle",
+"location": "Argentina",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+},
+{
+"title": "Graphic Design Intern",
+"company": "Sezzle",
+"location": "Bogota, Colombia",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
 },
 {
 "title": "Graphic Design Intern",
@@ -2197,18 +2205,10 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Argentina",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
-},
-{
-"title": "Product Data Intern",
-"company": "Sezzle",
 "location": "Peru",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
 },
 {
 "title": "Product Data Intern",
@@ -2217,6 +2217,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
+},
+{
+"title": "Product Data Intern",
+"company": "Sezzle",
+"location": "Peru",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
 },
 {
 "title": "Marketing Internship - Content Creation (6 Months Internship)",
