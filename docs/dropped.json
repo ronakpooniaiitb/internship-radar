@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-17 12:50 IST",
-"count": 291,
+"updated": "2026-12-17 23:59 IST",
+"count": 290,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -187,6 +187,14 @@
 "url": "https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223"
 },
 {
+"title": "Frontend Intern",
+"company": "TrueFoundry",
+"location": "Bengaluru",
+"source": "Greenhouse",
+"why": "excluded word: Frontend",
+"url": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008"
+},
+{
 "title": "Fullstack Engineering Internship, Product Team (Fall 2026 & Winter 2027)",
 "company": "composio",
 "location": "sf",
@@ -259,6 +267,14 @@
 "url": "https://himalayas.app/companies/center-for-international-environmental-law-ciel/jobs/legal-fellowship-5322647446?utm_source=api"
 },
 {
+"title": "2027 - Legal Intern, Dublin",
+"company": "MongoDB",
+"location": "Dublin",
+"source": "Greenhouse",
+"why": "excluded word: Legal",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
+},
+{
 "title": "Legal Intern (Summer 2027)",
 "company": "Muon Space",
 "location": "United States",
@@ -293,18 +309,18 @@
 {
 "title": "Legal Intern (Practicante de Derecho)",
 "company": "Sezzle",
-"location": "Bogota, Colombia",
-"source": "Greenhouse",
-"why": "excluded word: Legal",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7996052003"
-},
-{
-"title": "Legal Intern (Practicante de Derecho)",
-"company": "Sezzle",
 "location": "Peru",
 "source": "Greenhouse",
 "why": "excluded word: Legal",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8010488003"
+},
+{
+"title": "Legal Intern (Practicante de Derecho)",
+"company": "Sezzle",
+"location": "Bogota, Colombia",
+"source": "Greenhouse",
+"why": "excluded word: Legal",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7996052003"
 },
 {
 "title": "MBA Intern – KKR Capstone Team - Singapore - 6 months",
@@ -373,18 +389,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -453,18 +469,18 @@
 {
 "title": "PhD Data Scientist, Intern",
 "company": "Stripe",
-"location": "New York, Seattle, South San Francisco HQ",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8194283"
-},
-{
-"title": "PhD Data Scientist, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8194285"
+},
+{
+"title": "PhD Data Scientist, Intern",
+"company": "Stripe",
+"location": "New York, Seattle, South San Francisco HQ",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8194283"
 },
 {
 "title": "PhD Machine Learning Engineer, Intern",
@@ -505,14 +521,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Sales Development",
 "url": "https://careers.airbnb.com/positions/8372095?gh_jid=8372095"
-},
-{
-"title": "Security Research Internship",
-"company": "CertiK",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Security",
-"url": "https://jobicy.com/jobs/155448-security-research-internship"
 },
 {
 "title": "Security Engineer Intern",
@@ -645,18 +653,18 @@
 {
 "title": "Software Engineering Intern",
 "company": "Datadog",
-"location": "Madrid, Spain",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
-},
-{
-"title": "Software Engineering Intern",
-"company": "Datadog",
 "location": "Paris, France",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
+},
+{
+"title": "Software Engineering Intern",
+"company": "Datadog",
+"location": "Madrid, Spain",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
 },
 {
 "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -1059,14 +1067,6 @@
 "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
 },
 {
-"title": "Software Engineer (UI) - Winter Intern",
-"company": "Rubrik Job Board",
-"location": "Bangalore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
-},
-{
 "title": "Software Engineering Intern (Summer 2027)",
 "company": "Scale AI",
 "location": "Doha, Qatar",
@@ -1109,18 +1109,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1443,12 +1443,28 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003"
 },
 {
+"title": "Finance & Strategy Intern",
+"company": "Stripe",
+"location": "San Francisco, New York",
+"source": "Greenhouse",
+"why": "on-site outside India",
+"url": "https://stripe.com/jobs/search?gh_jid=8496305"
+},
+{
 "title": "Financial Data Analyst Intern, Technical Operations",
 "company": "Stripe",
 "location": "Singapore",
 "source": "Greenhouse",
 "why": "on-site outside India",
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
+},
+{
+"title": "Founders Associate Praktikum (m/w/d)",
+"company": "CBAM Estimator GmbH",
+"location": "Stuttgart",
+"source": "Arbeitnow",
+"why": "remote, but only for another region",
+"url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/founders-associate-praktikum-stuttgart-131681"
 },
 {
 "title": "Business Development Intern",
@@ -1467,36 +1483,12 @@
 "url": "https://himalayas.app/companies/jerseystem/jobs/huca901-internship-program-manager?utm_source=api"
 },
 {
-"title": "Praktikum Marketing & Growth (m/w/d)",
-"company": "KLUUU",
-"location": "Cologne",
-"source": "Arbeitnow",
-"why": "remote, but only for another region",
-"url": "https://www.arbeitnow.com/jobs/companies/kluuu/praktikum-marketing-growth-cologne-265038"
-},
-{
 "title": "Risk Strategy Intern",
 "company": "ramp",
 "location": "New York, NY (HQ)",
 "source": "Ashby",
 "why": "remote, but only for another region",
 "url": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109"
-},
-{
-"title": "Product Management Intern",
-"company": "Sezzle",
-"location": "Argentina, Remote",
-"source": "Greenhouse",
-"why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
-},
-{
-"title": "Product Management Intern",
-"company": "Sezzle",
-"location": "Brazil, Remote",
-"source": "Greenhouse",
-"why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003948003"
 },
 {
 "title": "Product Management Intern",
@@ -1515,6 +1507,30 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003977003"
 },
 {
+"title": "Product Management Intern",
+"company": "Sezzle",
+"location": "Argentina, Remote",
+"source": "Greenhouse",
+"why": "remote, but only for another region",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
+},
+{
+"title": "Product Management Intern",
+"company": "Sezzle",
+"location": "Brazil, Remote",
+"source": "Greenhouse",
+"why": "remote, but only for another region",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003948003"
+},
+{
+"title": "Product Manager Intern, ShopX(Rewards)",
+"company": "Sezzle",
+"location": "Colombia, Remote",
+"source": "Greenhouse",
+"why": "remote, but only for another region",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
+},
+{
 "title": "Product Manager Intern, ShopX(Rewards)",
 "company": "Sezzle",
 "location": "Brazil, Remote",
@@ -1529,14 +1545,6 @@
 "source": "Greenhouse",
 "why": "remote, but only for another region",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
-},
-{
-"title": "Product Manager Intern, ShopX(Rewards)",
-"company": "Sezzle",
-"location": "Colombia, Remote",
-"source": "Greenhouse",
-"why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
 },
 {
 "title": "Product Manager Intern, ShopX(Rewards)",
@@ -1593,14 +1601,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124"
-},
-{
-"title": "Junior Internship Opportunity",
-"company": "Apogee Global RMS",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/apogee-global-rms/jobs/junior-internship-opportunity?utm_source=api"
 },
 {
 "title": "Advertising Content Intern",
@@ -1827,6 +1827,14 @@
 "url": "https://himalayas.app/companies/jasya-consultancy/jobs/internship?utm_source=api"
 },
 {
+"title": "Unpaid Marketing Internship at Job Squad - Fully Remote",
+"company": "Job Squad",
+"location": "Cyprus | Estonia | Finland | France | Greece | Ireland | Latvia | Lithuania | Netherlands | Poland | Romania | South Africa | Spain | Sweden | United Kingdom",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/job-squad/jobs/unpaid-marketing-internship-at-job-squad-fully-remote?utm_source=api"
+},
+{
 "title": "Communications Intern",
 "company": "Keeper Security, Inc.",
 "location": "United States",
@@ -1915,14 +1923,6 @@
 "url": "https://himalayas.app/companies/mendelia/jobs/intern?utm_source=api"
 },
 {
-"title": "Research Intern",
-"company": "mercor",
-"location": "San Francisco",
-"source": "Ashby",
-"why": "role not in your list",
-"url": "https://jobs.ashbyhq.com/mercor/e6502490-37c6-471a-9ffb-cf397764c518"
-},
-{
 "title": "Business & Finance Professional Internship",
 "company": "Metasys",
 "location": "United States",
@@ -1993,14 +1993,6 @@
 "source": "Lever",
 "why": "role not in your list",
 "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3"
-},
-{
-"title": "Brand and Communications Associate (m/f/d)",
-"company": "Planet A",
-"location": "Berlin",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856"
 },
 {
 "title": "Zoho Agentic AI Internship Program",
@@ -2157,26 +2149,10 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Bogota, Colombia",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
 "location": "Brazil",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195951003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
-"location": "Mexico",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
 },
 {
 "title": "Graphic Design Intern",
@@ -2195,12 +2171,20 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
 },
 {
-"title": "Product Data Intern",
+"title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Peru",
+"location": "Mexico",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
+},
+{
+"title": "Graphic Design Intern",
+"company": "Sezzle",
+"location": "Bogota, Colombia",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
 },
 {
 "title": "Product Data Intern",
@@ -2209,6 +2193,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
+},
+{
+"title": "Product Data Intern",
+"company": "Sezzle",
+"location": "Peru",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
 },
 {
 "title": "Marketing Internship - Content Creation (6 Months Internship)",
@@ -2237,18 +2229,18 @@
 {
 "title": "Product Design Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332683"
-},
-{
-"title": "Product Design Intern",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332681"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332683"
 },
 {
 "title": "Communications Intern",
