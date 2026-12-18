@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-18 12:09 IST",
-"count": 287,
+"updated": "2026-12-18 23:41 IST",
+"count": 285,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -145,14 +145,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Engineer",
 "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510"
-},
-{
-"title": "Products Analytics Engineer - Internship",
-"company": "ledger",
-"location": "Paris, France",
-"source": "Ashby",
-"why": "excluded word: Engineer",
-"url": "https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2"
 },
 {
 "title": "Research Engineer Intern - Environments, Data and Post-Training",
@@ -373,18 +365,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -397,18 +389,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -469,18 +461,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Trainee - Recruitment Coordinator",
@@ -537,6 +529,14 @@
 "source": "Workable",
 "why": "excluded word: Security",
 "url": "https://apply.workable.com/j/BD5ADDAFB9"
+},
+{
+"title": "Trainee Security Analyst",
+"company": "ProArch",
+"location": "Hyderabad, Telangana, India",
+"source": "Workable",
+"why": "excluded word: Security",
+"url": "https://apply.workable.com/j/79BDD471DA"
 },
 {
 "title": "Enterprise Security Intern (Summer 2027)",
@@ -675,14 +675,6 @@
 "url": "https://himalayas.app/companies/gig-centric/jobs/virtual-software-trainer-internship-video-editor-internship-2821409819?utm_source=api"
 },
 {
-"title": "Associate Software Development Engineer (SDE) Intern",
-"company": "hevodata",
-"location": "Bangalore, India",
-"source": "Lever",
-"why": "excluded word: Software",
-"url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
-},
-{
 "title": "Software Engineer Intern",
 "company": "mercor",
 "location": "San Francisco",
@@ -697,6 +689,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099"
+},
+{
+"title": "Software Engineering Internship, Remote Vehicle Assistance (RVA)",
+"company": "Motional",
+"location": "Singapore",
+"source": "Jobicy",
+"why": "excluded word: Software",
+"url": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva"
 },
 {
 "title": "Software Engineer Intern (Summer 2027)",
@@ -785,14 +785,6 @@
 "source": "Lever",
 "why": "excluded word: Software",
 "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb"
-},
-{
-"title": "Privacy and Civil Liberties Software Engineer, Internship",
-"company": "palantir",
-"location": "New York, NY",
-"source": "Lever",
-"why": "excluded word: Software",
-"url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b"
 },
 {
 "title": "Software Engineer, Internship",
@@ -913,6 +905,14 @@
 "source": "Lever",
 "why": "excluded word: Software",
 "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
+},
+{
+"title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
+"company": "palantir",
+"location": "New York, NY",
+"source": "Lever",
+"why": "excluded word: Software",
+"url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b"
 },
 {
 "title": "Software Engineer, Internship - Production Infrastructure",
@@ -1049,6 +1049,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+},
+{
+"title": "Software Engineer (CPD) - Winter Intern",
+"company": "Rubrik Job Board",
+"location": "Bangalore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
 },
 {
 "title": "Software Engineering Intern (Summer 2027)",
@@ -1443,14 +1451,6 @@
 "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283"
 },
 {
-"title": "Founders Associate Praktikum (m/w/d)",
-"company": "CBAM Estimator GmbH",
-"location": "Stuttgart",
-"source": "Arbeitnow",
-"why": "remote, but only for another region",
-"url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/founders-associate-praktikum-stuttgart-131681"
-},
-{
 "title": "Business Development Intern",
 "company": "IN-VR",
 "location": "Brazil",
@@ -1587,14 +1587,6 @@
 "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124"
 },
 {
-"title": "Advertising Content Intern",
-"company": "Benzinga",
-"location": "US Only",
-"source": "RemoteOK",
-"why": "role not in your list",
-"url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882"
-},
-{
 "title": "India Intern",
 "company": "BowerGroupAsia",
 "location": "India",
@@ -1697,14 +1689,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/datacor/jobs/summer-2027-technical-internship-program?utm_source=api"
-},
-{
-"title": "Applied Science Intern",
-"company": "Datadog",
-"location": "Paris, France",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
 },
 {
 "title": "Global Collections Analyst Intern",
@@ -2205,18 +2189,18 @@
 {
 "title": "Product Design Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332683"
-},
-{
-"title": "Product Design Intern",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332681"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332683"
 },
 {
 "title": "Communications Intern",
