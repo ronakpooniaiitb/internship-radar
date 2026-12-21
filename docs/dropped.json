@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20 23:20 IST",
+"updated": "2026-12-21 12:48 IST",
 "count": 282,
 "dropped": [
 {
@@ -365,18 +365,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -437,18 +437,18 @@
 {
 "title": "PhD Data Scientist, Intern",
 "company": "Stripe",
-"location": "New York, Seattle, South San Francisco HQ",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8194283"
-},
-{
-"title": "PhD Data Scientist, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8194285"
+},
+{
+"title": "PhD Data Scientist, Intern",
+"company": "Stripe",
+"location": "New York, Seattle, South San Francisco HQ",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8194283"
 },
 {
 "title": "PhD Machine Learning Engineer, Intern",
@@ -465,14 +465,6 @@
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "Trainee - Recruitment Coordinator",
-"company": "meesho",
-"location": "Bangalore, Karnataka",
-"source": "Lever",
-"why": "excluded word: Recruit",
-"url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c"
 },
 {
 "title": "Sales Development Intern, Services, France",
@@ -629,18 +621,18 @@
 {
 "title": "Software Engineering Intern",
 "company": "Datadog",
-"location": "Madrid, Spain",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
-},
-{
-"title": "Software Engineering Intern",
-"company": "Datadog",
 "location": "Paris, France",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
+},
+{
+"title": "Software Engineering Intern",
+"company": "Datadog",
+"location": "Madrid, Spain",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
 },
 {
 "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -1017,14 +1009,6 @@
 "source": "Ashby",
 "why": "excluded word: Software",
 "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8"
-},
-{
-"title": "Software Engineering Intern, Android (Summer 2027)",
-"company": "Robinhood",
-"location": "Menlo Park, CA; New York, NY",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961"
 },
 {
 "title": "Software Engineering Intern, iOS (Summer 2027)",
@@ -1523,14 +1507,6 @@
 "url": "https://himalayas.app/companies/a-n-publishing/jobs/international-editor-internship-9285103462?utm_source=api"
 },
 {
-"title": "Internship",
-"company": "Acklen Avenue",
-"location": "Argentina | Belize | Bolivia | Brazil | Chile | Colombia | Costa Rica | Ecuador | El Salvador | Guatemala | Honduras | Mexico | Nicaragua | Panama | Paraguay | Peru | Uruguay",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/acklen-avenue/jobs/internship?utm_source=api"
-},
-{
 "title": "Brand Marketing Intern, France",
 "company": "Airbnb",
 "location": "Paris, France",
@@ -1843,6 +1819,14 @@
 "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/praktikum-sales-ma-berlin-436688"
 },
 {
+"title": "Praktikum Sales M&A (m/w/d)",
+"company": "Levaris Capital",
+"location": "Berlin",
+"source": "Arbeitnow",
+"why": "role not in your list",
+"url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/praktikum-sales-ma-berlin-436688"
+},
+{
 "title": "Video Editor-Hindi - Intern(Gyan Tv)",
 "company": "Lokal App",
 "location": "Bengaluru, Karnataka, India",
@@ -1873,6 +1857,14 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/metasys/jobs/tech-ops-internship?utm_source=api"
+},
+{
+"title": "Free Internship 2021",
+"company": "MicroPyramid Informatics Pvt Ltd",
+"location": "India",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/micropyramid-informatics-pvt-ltd/jobs/free-internship-2021-6558433506?utm_source=api"
 },
 {
 "title": "Intern (ESG)",
@@ -1921,6 +1913,14 @@
 "source": "Lever",
 "why": "role not in your list",
 "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3"
+},
+{
+"title": "Intern - Admin team",
+"company": "paytm",
+"location": "Noida, Uttar Pradesh",
+"source": "Lever",
+"why": "role not in your list",
+"url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc"
 },
 {
 "title": "Zoho Agentic AI Internship Program",
@@ -2149,18 +2149,18 @@
 {
 "title": "Data Analyst, Intern",
 "company": "Stripe",
-"location": "New York, Seattle, South San Francisco HQ",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8194291"
-},
-{
-"title": "Data Analyst, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+},
+{
+"title": "Data Analyst, Intern",
+"company": "Stripe",
+"location": "New York, Seattle, South San Francisco HQ",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8194291"
 },
 {
 "title": "Product Design Intern",
