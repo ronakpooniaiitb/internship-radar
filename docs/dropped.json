@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-22 13:05 IST",
-"count": 278,
+"updated": "2026-12-23 01:27 IST",
+"count": 274,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -243,14 +243,6 @@
 "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
 },
 {
-"title": "Legal Fellowship",
-"company": "Center for International Environmental Law (CIEL)",
-"location": "Switzerland | United States",
-"source": "Himalayas",
-"why": "excluded word: Legal",
-"url": "https://himalayas.app/companies/center-for-international-environmental-law-ciel/jobs/legal-fellowship-5322647446?utm_source=api"
-},
-{
 "title": "Commercial Legal Intern",
 "company": "ledger",
 "location": "Paris, France",
@@ -413,18 +405,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -621,18 +613,18 @@
 {
 "title": "Software Engineering Intern",
 "company": "Datadog",
-"location": "Madrid, Spain",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
-},
-{
-"title": "Software Engineering Intern",
-"company": "Datadog",
 "location": "Paris, France",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
+},
+{
+"title": "Software Engineering Intern",
+"company": "Datadog",
+"location": "Madrid, Spain",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
 },
 {
 "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -1045,18 +1037,18 @@
 {
 "title": "Software Engineer Intern",
 "company": "Sezzle",
-"location": "Peru",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003"
-},
-{
-"title": "Software Engineer Intern",
-"company": "Sezzle",
 "location": "Colombia, Remote",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
+},
+{
+"title": "Software Engineer Intern",
+"company": "Sezzle",
+"location": "Peru",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003"
 },
 {
 "title": "High School Internship, Software Engineering (Summer 2027)",
@@ -1069,18 +1061,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "London",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130867"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "Singapore",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130883"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "London",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130867"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1195,14 +1187,6 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7712139003"
 },
 {
-"title": "Talent & Recruitment Internship",
-"company": "SyncVR Medical",
-"location": "Netherlands",
-"source": "Himalayas",
-"why": "excluded word: Talent",
-"url": "https://himalayas.app/companies/syncvr-medical/jobs/talent-recruitment-internship?utm_source=api"
-},
-{
 "title": "Talent Operations Intern",
 "company": "weekdayworks",
 "location": "India",
@@ -1256,7 +1240,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
 },
 {
 "title": "Intern Program Manager (12 month contract)",
@@ -1264,7 +1248,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
 },
 {
 "title": "Product Manager Intern (2027) - Austin, TX",
@@ -1427,14 +1411,6 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
 },
 {
-"title": "Founders Associate Pflichtpraktikum (all genders)",
-"company": "Code Gaia",
-"location": "Berlin",
-"source": "Arbeitnow",
-"why": "remote, but only for another region",
-"url": "https://www.arbeitnow.com/jobs/companies/code-gaia/founders-associate-pflichtpraktikum-all-genders-berlin-205972"
-},
-{
 "title": "Business Development Intern",
 "company": "IN-VR",
 "location": "Brazil",
@@ -1461,22 +1437,6 @@
 {
 "title": "Product Manager Intern, ShopX(Rewards)",
 "company": "Sezzle",
-"location": "Mexico, Remote",
-"source": "Greenhouse",
-"why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
-},
-{
-"title": "Product Manager Intern, ShopX(Rewards)",
-"company": "Sezzle",
-"location": "Brazil, Remote",
-"source": "Greenhouse",
-"why": "remote, but only for another region",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044474003"
-},
-{
-"title": "Product Manager Intern, ShopX(Rewards)",
-"company": "Sezzle",
 "location": "Argentina, Remote",
 "source": "Greenhouse",
 "why": "remote, but only for another region",
@@ -1489,6 +1449,22 @@
 "source": "Greenhouse",
 "why": "remote, but only for another region",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
+},
+{
+"title": "Product Manager Intern, ShopX(Rewards)",
+"company": "Sezzle",
+"location": "Mexico, Remote",
+"source": "Greenhouse",
+"why": "remote, but only for another region",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
+},
+{
+"title": "Product Manager Intern, ShopX(Rewards)",
+"company": "Sezzle",
+"location": "Brazil, Remote",
+"source": "Greenhouse",
+"why": "remote, but only for another region",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044474003"
 },
 {
 "title": "International Editor (Internship)",
@@ -1505,6 +1481,22 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/acklen-avenue/jobs/internship?utm_source=api"
+},
+{
+"title": "Regional Network Management Intern – Middle East & North Africa (MENA)",
+"company": "Aflatoun International",
+"location": "Afghanistan | Albania | Algeria | Andorra | Angola | Antarctica | Armenia | Austria | Azerbaijan | Bahrain | Belarus | Belgium | Benin | Bosnia and Herzegovina | Botswana | Bouvet Island | Bulgaria | Burkina Faso | Burundi | Cabo Verde | Cameroon | Central African Republic | Chad | Comoros | Congo | Congo, The Democratic Republic of the | Cook Islands | Croatia | Curaçao | Cyprus | Czechia | Côte d'Ivoire | Denmark | Djibouti | Egypt | Equatorial Guinea | Eritrea | Estonia | Eswatini | Ethiopia | Faroe Islands | Finland | France | French Guiana | French Southern Territories | Gabon | Gambia | Georgia | Germany | Ghana | Gibraltar | Greece | Greenland | Guadeloupe | Guernsey | Guinea | Guinea-Bissau | Heard Island and McDonald Islands | Holy See (Vatican City State) | Hungary | Iceland | Iran | Iraq | Ireland | Isle of Man | Israel | Italy | Jersey | Jordan | Kazakhstan | Kenya | Kosovo | Kuwait | Kyrgyzstan | Latvia | Lebanon | Lesotho | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Madagascar | Malawi | Mali | Malta | Martinique | Mauritania | Mauritius | Mayotte | Moldova | Monaco | Montenegro | Morocco | Mozambique | Namibia | Netherlands | Niger | Nigeria | North Macedonia | Norway | Oman | Palestine, State of | Poland | Portugal | Qatar | Romania | Rwanda | Réunion | Saint Barthélemy | Saint Helena, Ascension and Tristan da Cunha | Saint Martin (French part) | Saint Pierre and Miquelon | San Marino | Sao Tome and Principe | Saudi Arabia | Senegal | Serbia | Seychelles | Sierra Leone | Sint Maarten (Dutch part) | Slovakia | Slovenia | Somalia | South Africa | South Sudan | Spain | Sudan | Svalbard and Jan Mayen | Sweden | Switzerland | Syrian Arab Republic | Tajikistan | Tanzania | Togo | Tunisia | Turkey | Turkmenistan | Uganda | Ukraine | United Arab Emirates | United Kingdom | Uzbekistan | Western Sahara | Yemen | Zambia | Zimbabwe | Åland Islands",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-middle-east-north-africa-mena?utm_source=api"
+},
+{
+"title": "Europe and Central Asia (ECA) Regional Network Management Intern",
+"company": "Aflatoun International",
+"location": "Netherlands",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/aflatoun-international/jobs/europe-and-central-asia-eca-regional-network-management-intern?utm_source=api"
 },
 {
 "title": "Brand Marketing Intern, France",
@@ -1651,7 +1643,7 @@
 "url": "https://himalayas.app/companies/datacor/jobs/summer-2027-technical-internship-program?utm_source=api"
 },
 {
-"title": "Global Collections Analyst Intern",
+"title": "Global Collections Analyst Intern (Summer 2027)",
 "company": "Dropbox",
 "location": "Remote - Ireland",
 "source": "Greenhouse",
@@ -1705,14 +1697,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004"
-},
-{
-"title": "Research Intern - Middle East and North Africa (MENA)",
-"company": "Free the Slaves",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/free-the-slaves/jobs/research-intern-middle-east-and-north-africa-mena?utm_source=api"
 },
 {
 "title": "Internship",
@@ -1771,14 +1755,6 @@
 "url": "https://job-boards.greenhouse.io/landor/jobs/8190084"
 },
 {
-"title": "Music Production & Sound Design Intern (m/w/d)",
-"company": "Landor",
-"location": "Munich",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/landor/jobs/8484634"
-},
-{
 "title": "Springboard Internship - Architecture",
 "company": "Landor",
 "location": "Mumbai",
@@ -1825,22 +1801,6 @@
 "source": "Workable",
 "why": "role not in your list",
 "url": "https://apply.workable.com/j/5BCB305DD1"
-},
-{
-"title": "Working Student (f/m/x) Robot Remote Operator",
-"company": "Magazino GmbH",
-"location": "Munich",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964"
-},
-{
-"title": "Werkstudent (w/m/x) Robot Remote Operator",
-"company": "Magazino GmbH",
-"location": "Munich",
-"source": "Arbeitnow",
-"why": "role not in your list",
-"url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509"
 },
 {
 "title": "Intern",
@@ -1897,6 +1857,14 @@
 "source": "Ashby",
 "why": "role not in your list",
 "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
+},
+{
+"title": "Summer Internship 2027",
+"company": "OFR Consultants Limited",
+"location": "United Kingdom",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/ofr-consultants-limited/jobs/summer-internship-2027?utm_source=api"
 },
 {
 "title": "Finance Operator Intern",
@@ -2077,14 +2045,6 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Argentina",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
 "location": "Peru",
 "source": "Greenhouse",
 "why": "role not in your list",
@@ -2101,6 +2061,14 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
+"location": "Argentina",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+},
+{
+"title": "Graphic Design Intern",
+"company": "Sezzle",
 "location": "Brazil",
 "source": "Greenhouse",
 "why": "role not in your list",
@@ -2109,18 +2077,18 @@
 {
 "title": "Product Data Intern",
 "company": "Sezzle",
-"location": "Colombia, Remote",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
-},
-{
-"title": "Product Data Intern",
-"company": "Sezzle",
 "location": "Peru",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
+},
+{
+"title": "Product Data Intern",
+"company": "Sezzle",
+"location": "Colombia, Remote",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
 },
 {
 "title": "Internship",
