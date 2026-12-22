@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22 03:12 IST",
+ "updated": "2026-12-22 13:05 IST",
  "count": 6,
- "scanned_postings": 12146,
- "sources_ok": 202,
+ "scanned_postings": 12142,
+ "sources_ok": 201,
  "sources_total": 378,
  "jobs": [
   {
@@ -117,7 +117,13 @@
    "source": "https://boards.greenhouse.io/safariai",
    "postings": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/safariai/jobs?content=true",
-   "seconds": 0.1
+   "seconds": 0.3
+  },
+  {
+   "source": "Deel (https://jobs.ashbyhq.com/deel)",
+   "postings": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/deel",
+   "seconds": 0.0
   },
   {
    "source": "Dream Sports",
@@ -1173,7 +1179,7 @@
    "source": "https://boards.greenhouse.io/successkpiinc",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "https://apply.workable.com/unosecur",
@@ -1182,16 +1188,10 @@
    "seconds": 0.2
   },
   {
-   "source": "Deel (https://jobs.ashbyhq.com/deel)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.0
-  },
-  {
    "source": "https://boards.greenhouse.io/remotecom",
    "postings": 0,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "https://jobs.ashbyhq.com/vercel",
@@ -1203,13 +1203,19 @@
    "source": "https://jobs.lever.co/spotify",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "PhonePe (https://apply.workable.com/phonepe)",
    "postings": 0,
    "error": null,
    "seconds": 0.2
+  },
+  {
+   "source": "Swiggy (https://apply.workable.com/swiggy)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
   },
   {
    "source": "https://jobs.smartrecruiters.com/Visa",
@@ -1221,16 +1227,10 @@
    "source": "Zomato (https://apply.workable.com/zomato)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Swiggy (https://apply.workable.com/swiggy)",
-   "postings": 0,
-   "error": null,
    "seconds": 0.2
   },
   {
-   "source": "Flipkart (https://apply.workable.com/flipkart)",
+   "source": "Blinkit (https://apply.workable.com/blinkit)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1242,13 +1242,25 @@
    "seconds": 0.2
   },
   {
-   "source": "Blinkit (https://apply.workable.com/blinkit)",
+   "source": "Nykaa (https://apply.workable.com/nykaa)",
    "postings": 0,
    "error": null,
    "seconds": 0.2
   },
   {
+   "source": "Rapido (https://apply.workable.com/rapido)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
    "source": "Myntra (https://apply.workable.com/myntra)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
+  },
+  {
+   "source": "Uber India (https://apply.workable.com/uber-india)",
    "postings": 0,
    "error": null,
    "seconds": 0.2
@@ -1260,22 +1272,16 @@
    "seconds": 0.2
   },
   {
-   "source": "Uber India (https://apply.workable.com/uber-india)",
+   "source": "Flipkart (https://apply.workable.com/flipkart)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.3
+  },
+  {
+   "source": "Unacademy (https://apply.workable.com/unacademy)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
-  },
-  {
-   "source": "Nykaa (https://apply.workable.com/nykaa)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Dream11 (https://apply.workable.com/dream11)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
   },
   {
    "source": "upGrad (https://apply.workable.com/upgrad)",
@@ -1290,7 +1296,13 @@
    "seconds": 0.1
   },
   {
-   "source": "PhysicsWallah (https://apply.workable.com/physicswallah)",
+   "source": "Dream11 (https://apply.workable.com/dream11)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
+  },
+  {
+   "source": "Simplilearn (https://apply.workable.com/simplilearn)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1302,52 +1314,22 @@
    "seconds": 0.1
   },
   {
-   "source": "Unacademy (https://apply.workable.com/unacademy)",
+   "source": "PhysicsWallah (https://apply.workable.com/physicswallah)",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "InterviewBit (https://apply.workable.com/interviewbit)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Rapido (https://apply.workable.com/rapido)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.3
-  },
-  {
-   "source": "Simplilearn (https://apply.workable.com/simplilearn)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Spinny (https://apply.workable.com/spinny)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "EaseMyTrip (https://apply.workable.com/easemytrip)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "MakeMyTrip (https://apply.workable.com/makemytrip)",
-   "postings": 0,
-   "error": null,
    "seconds": 0.2
-  },
-  {
-   "source": "Country Delight (https://apply.workable.com/country-delight)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
   },
   {
    "source": "Cars24 (https://apply.workable.com/cars24)",
@@ -1356,13 +1338,7 @@
    "seconds": 0.2
   },
   {
-   "source": "OYO (https://apply.workable.com/oyo)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "BigBasket (https://apply.workable.com/bigbasket)",
+   "source": "MakeMyTrip (https://apply.workable.com/makemytrip)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1377,16 +1353,28 @@
    "source": "Urban Company (https://apply.workable.com/urban-company)",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
-   "source": "Delhivery (https://apply.workable.com/delhivery)",
+   "source": "Country Delight (https://apply.workable.com/country-delight)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
   },
   {
+   "source": "OYO (https://apply.workable.com/oyo)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
+  },
+  {
    "source": "Dunzo (https://apply.workable.com/dunzo)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
+   "source": "Delhivery (https://apply.workable.com/delhivery)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1396,6 +1384,18 @@
    "postings": 0,
    "error": null,
    "seconds": 0.1
+  },
+  {
+   "source": "EaseMyTrip (https://apply.workable.com/easemytrip)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
+  },
+  {
+   "source": "BigBasket (https://apply.workable.com/bigbasket)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
   },
   {
    "source": "Shadowfax (https://apply.workable.com/shadowfax)",
@@ -1410,13 +1410,25 @@
    "seconds": 0.1
   },
   {
+   "source": "Rivigo (https://apply.workable.com/rivigo)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
+   "source": "BlackBuck (https://apply.workable.com/blackbuck)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
    "source": "Jumbotail (https://apply.workable.com/jumbotail)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
   },
   {
-   "source": "Rivigo (https://apply.workable.com/rivigo)",
+   "source": "Lenskart (https://apply.workable.com/lenskart)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1431,19 +1443,7 @@
    "source": "Mamaearth (https://apply.workable.com/mamaearth)",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Lenskart (https://apply.workable.com/lenskart)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Livspace (https://apply.workable.com/livspace)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "NoBroker (https://apply.workable.com/nobroker)",
@@ -1452,31 +1452,19 @@
    "seconds": 0.1
   },
   {
-   "source": "BlackBuck (https://apply.workable.com/blackbuck)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
    "source": "Housing (https://apply.workable.com/housing)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
   },
   {
-   "source": "Square Yards (https://apply.workable.com/squareyards)",
+   "source": "Livspace (https://apply.workable.com/livspace)",
    "postings": 0,
    "error": null,
    "seconds": 0.2
   },
   {
-   "source": "HealthifyMe (https://apply.workable.com/healthifyme)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Pristyn Care (https://apply.workable.com/pristyncare)",
+   "source": "Square Yards (https://apply.workable.com/squareyards)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1485,13 +1473,19 @@
    "source": "Practo (https://apply.workable.com/practo)",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "Tata 1mg (https://apply.workable.com/tata-1mg)",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
+  },
+  {
+   "source": "HealthifyMe (https://apply.workable.com/healthifyme)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
   },
   {
    "source": "Cult.fit (https://apply.workable.com/cultfit)",
@@ -1506,7 +1500,7 @@
    "seconds": 0.1
   },
   {
-   "source": "Acko (https://apply.workable.com/acko)",
+   "source": "PayU (https://apply.workable.com/payu)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1518,10 +1512,10 @@
    "seconds": 0.1
   },
   {
-   "source": "BharatPe (https://apply.workable.com/bharatpe)",
+   "source": "Pristyn Care (https://apply.workable.com/pristyncare)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Juspay (https://apply.workable.com/juspay)",
@@ -1530,19 +1524,7 @@
    "seconds": 0.1
   },
   {
-   "source": "PayU (https://apply.workable.com/payu)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "KreditBee (https://apply.workable.com/kreditbee)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Jar (https://apply.workable.com/jar)",
+   "source": "BharatPe (https://apply.workable.com/bharatpe)",
    "postings": 0,
    "error": null,
    "seconds": 0.1
@@ -1554,19 +1536,37 @@
    "seconds": 0.1
   },
   {
+   "source": "Jar (https://apply.workable.com/jar)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
+   "source": "Acko (https://apply.workable.com/acko)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
+  },
+  {
+   "source": "Freshworks (https://jobs.lever.co/freshworks)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
    "source": "Plum (https://apply.workable.com/plum)",
    "postings": 0,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
+  },
+  {
+   "source": "KreditBee (https://apply.workable.com/kreditbee)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.2
   },
   {
    "source": "Loom (https://jobs.ashbyhq.com/loom)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.0
-  },
-  {
-   "source": "Hubstaff (https://jobs.ashbyhq.com/hubstaff)",
    "postings": 0,
    "error": null,
    "seconds": 0.0
@@ -1578,6 +1578,12 @@
    "seconds": 0.1
   },
   {
+   "source": "Hubstaff (https://jobs.ashbyhq.com/hubstaff)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.0
+  },
+  {
    "source": "Character AI (https://jobs.ashbyhq.com/character)",
    "postings": 0,
    "error": null,
@@ -1587,13 +1593,7 @@
    "source": "Kraken (https://apply.workable.com/kraken)",
    "postings": 0,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Freshworks (https://jobs.lever.co/freshworks)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.5
+   "seconds": 0.1
   },
   {
    "source": "SurveyMonkey (https://boards.greenhouse.io/surveymonkey)",
@@ -1608,16 +1608,16 @@
    "seconds": 0.1
   },
   {
-   "source": "Handshake (https://boards.greenhouse.io/handshake)",
-   "postings": 0,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
    "source": "Andela (https://jobs.ashbyhq.com/andela)",
    "postings": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "source": "Handshake (https://boards.greenhouse.io/handshake)",
+   "postings": 0,
+   "error": null,
+   "seconds": 0.0
   },
   {
    "source": "Udemy (https://apply.workable.com/udemy)",
@@ -1629,7 +1629,7 @@
    "source": "https://jobs.smartrecruiters.com/ServiceNow",
    "postings": 1,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "Zolo (https://boards.greenhouse.io/zolo)",
@@ -1641,19 +1641,25 @@
    "source": "Ramp (https://boards.greenhouse.io/ramp)",
    "postings": 1,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "Brilliant (https://jobs.lever.co/brilliant)",
    "postings": 1,
    "error": null,
-   "seconds": 0.0
+   "seconds": 1.0
   },
   {
    "source": "Zapier (https://jobs.ashbyhq.com/zapier)",
    "postings": 2,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
+  },
+  {
+   "source": "Smallest.ai (https://jobs.ashbyhq.com/smallest)",
+   "postings": 2,
+   "error": null,
+   "seconds": 0.1
   },
   {
    "source": "Remote (https://boards.greenhouse.io/remote)",
@@ -1668,22 +1674,16 @@
    "seconds": 0.1
   },
   {
-   "source": "Smallest.ai (https://jobs.ashbyhq.com/smallest)",
-   "postings": 2,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
    "source": "Buffer (https://jobs.ashbyhq.com/buffer)",
    "postings": 2,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Scaler (https://jobs.ashbyhq.com/scaler)",
    "postings": 3,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "source": "Runway (https://jobs.ashbyhq.com/runway)",
@@ -1698,28 +1698,22 @@
    "seconds": 0.1
   },
   {
-   "source": "https://jobs.lever.co/fi",
-   "postings": 5,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
    "source": "https://apply.workable.com/huggingface",
    "postings": 5,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Navi (https://jobs.ashbyhq.com/navi)",
    "postings": 5,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "LlamaIndex (https://jobs.ashbyhq.com/llamaindex)",
    "postings": 5,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "Khan Academy (https://boards.greenhouse.io/khanacademy)",
@@ -1728,10 +1722,16 @@
    "seconds": 0.1
   },
   {
+   "source": "https://jobs.lever.co/fi",
+   "postings": 5,
+   "error": null,
+   "seconds": 15.3
+  },
+  {
    "source": "PostHog (https://jobs.ashbyhq.com/posthog)",
    "postings": 6,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "Typeform (https://boards.greenhouse.io/typeform)",
@@ -1743,22 +1743,34 @@
    "source": "https://boards.greenhouse.io/observeai",
    "postings": 7,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "Ditto (https://jobs.ashbyhq.com/ditto)",
    "postings": 8,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "Slice (https://boards.greenhouse.io/slice)",
    "postings": 8,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "Atlan (https://jobs.ashbyhq.com/atlan)",
+   "postings": 9,
+   "error": null,
+   "seconds": 0.0
+  },
+  {
+   "source": "Groww (https://boards.greenhouse.io/groww)",
+   "postings": 9,
+   "error": null,
+   "seconds": 0.3
+  },
+  {
+   "source": "Consensys (https://boards.greenhouse.io/consensys)",
    "postings": 9,
    "error": null,
    "seconds": 0.1
@@ -1770,28 +1782,22 @@
    "seconds": 0.0
   },
   {
-   "source": "Consensys (https://boards.greenhouse.io/consensys)",
-   "postings": 9,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Groww (https://boards.greenhouse.io/groww)",
-   "postings": 10,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
    "source": "Porter (https://boards.greenhouse.io/porter)",
    "postings": 10,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
+  },
+  {
+   "source": "Pocket FM (https://jobs.lever.co/pocketfm)",
+   "postings": 10,
+   "error": null,
+   "seconds": 0.3
   },
   {
    "source": "SpotDraft (https://jobs.ashbyhq.com/spotdraft)",
    "postings": 10,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "source": "Midjourney (https://jobs.ashbyhq.com/midjourney)",
@@ -1803,31 +1809,19 @@
    "source": "https://jobs.ashbyhq.com/bolna",
    "postings": 11,
    "error": null,
+   "seconds": 0.0
+  },
+  {
+   "source": "Airtable (https://boards.greenhouse.io/airtable)",
+   "postings": 11,
+   "error": null,
    "seconds": 0.1
   },
   {
    "source": "Miro (https://jobs.ashbyhq.com/miro)",
    "postings": 11,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Airtable (https://boards.greenhouse.io/airtable)",
-   "postings": 11,
-   "error": null,
    "seconds": 0.2
-  },
-  {
-   "source": "Pocket FM (https://jobs.lever.co/pocketfm)",
-   "postings": 11,
-   "error": null,
-   "seconds": 1.1
-  },
-  {
-   "source": "Truefoundry (https://boards.greenhouse.io/truefoundry)",
-   "postings": 12,
-   "error": null,
-   "seconds": 0.1
   },
   {
    "source": "Ledger (https://jobs.ashbyhq.com/ledger)",
@@ -1854,22 +1848,28 @@
    "seconds": 0.0
   },
   {
+   "source": "Outreach (https://jobs.lever.co/outreach)",
+   "postings": 14,
+   "error": null,
+   "seconds": 0.9
+  },
+  {
    "source": "CRED (https://jobs.lever.co/cred)",
    "postings": 15,
    "error": null,
-   "seconds": 2.6
+   "seconds": 0.1
   },
   {
-   "source": "Oyster (https://jobs.ashbyhq.com/oyster)",
+   "source": "Truefoundry (https://boards.greenhouse.io/truefoundry)",
    "postings": 15,
    "error": null,
    "seconds": 0.2
   },
   {
-   "source": "Outreach (https://jobs.lever.co/outreach)",
-   "postings": 16,
+   "source": "Oyster (https://jobs.ashbyhq.com/oyster)",
+   "postings": 15,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "Wise (https://boards.greenhouse.io/wise)",
@@ -1881,19 +1881,19 @@
    "source": "Toptal (https://jobs.lever.co/toptal)",
    "postings": 17,
    "error": null,
-   "seconds": 1.2
+   "seconds": 1.0
+  },
+  {
+   "source": "Druva (https://boards.greenhouse.io/druva)",
+   "postings": 18,
+   "error": null,
+   "seconds": 0.3
   },
   {
    "source": "MindTickle (https://jobs.lever.co/mindtickle)",
    "postings": 18,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Druva (https://boards.greenhouse.io/druva)",
-   "postings": 19,
-   "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "Composio (https://jobs.ashbyhq.com/composio)",
@@ -1905,49 +1905,49 @@
    "source": "Multiverse (https://jobs.ashbyhq.com/multiverse)",
    "postings": 19,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Pendo (https://boards.greenhouse.io/pendo)",
-   "postings": 20,
-   "error": null,
    "seconds": 0.1
   },
   {
    "source": "Lemlist (https://jobs.ashbyhq.com/lemlist)",
    "postings": 21,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
+  },
+  {
+   "source": "Pendo (https://boards.greenhouse.io/pendo)",
+   "postings": 21,
+   "error": null,
+   "seconds": 0.1
+  },
+  {
+   "source": "https://boards.greenhouse.io/glance",
+   "postings": 24,
+   "error": null,
+   "seconds": 0.4
   },
   {
    "source": "https://boards.greenhouse.io/discord",
-   "postings": 23,
+   "postings": 24,
    "error": null,
    "seconds": 0.1
   },
   {
    "source": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
-   "postings": 24,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "https://boards.greenhouse.io/glance",
    "postings": 25,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "https://apply.workable.com/proarch-3",
    "postings": 25,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "Remotive",
    "postings": 26,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "Turing (https://boards.greenhouse.io/turing)",
@@ -1959,13 +1959,13 @@
    "source": "Zeta (https://jobs.lever.co/zeta)",
    "postings": 30,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.7
   },
   {
    "source": "Giga ML (https://jobs.ashbyhq.com/gigaml)",
    "postings": 32,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.4
   },
   {
    "source": "https://jobs.ashbyhq.com/replit",
@@ -1977,85 +1977,85 @@
    "source": "Linear (https://jobs.ashbyhq.com/linear)",
    "postings": 33,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "Attentive (https://boards.greenhouse.io/attentive)",
    "postings": 35,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Mixpanel (https://boards.greenhouse.io/mixpanel)",
    "postings": 37,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Ema (https://jobs.ashbyhq.com/ema)",
    "postings": 38,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "https://jobs.smartrecruiters.com/Canva",
    "postings": 39,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "source": "Hevo Data (https://jobs.lever.co/hevodata)",
    "postings": 39,
    "error": null,
-   "seconds": 1.2
+   "seconds": 0.7
   },
   {
    "source": "Himalayas",
    "postings": 40,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "source": "Sarvam AI (https://jobs.ashbyhq.com/sarvam)",
    "postings": 46,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "Sigmoid (https://boards.greenhouse.io/sigmoid)",
    "postings": 47,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "Writer (https://jobs.ashbyhq.com/writer)",
    "postings": 47,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "source": "Amplitude (https://jobs.ashbyhq.com/amplitude)",
    "postings": 47,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Arbeitnow",
-   "postings": 48,
-   "error": null,
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "source": "Zenoti (https://boards.greenhouse.io/zenoti)",
-   "postings": 50,
+   "postings": 48,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "https://boards.greenhouse.io/inmobi",
    "postings": 55,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
+  },
+  {
+   "source": "Arbeitnow",
+   "postings": 55,
+   "error": null,
+   "seconds": 0.9
   },
   {
    "source": "https://jobs.lever.co/weekdayworks",
@@ -2065,7 +2065,7 @@
   },
   {
    "source": "Mercury (https://boards.greenhouse.io/mercury)",
-   "postings": 60,
+   "postings": 59,
    "error": null,
    "seconds": 0.1
   },
@@ -2073,25 +2073,25 @@
    "source": "Duolingo (https://boards.greenhouse.io/duolingo)",
    "postings": 61,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "Meesho (https://jobs.lever.co/meesho)",
-   "postings": 63,
+   "postings": 62,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "https://boards.greenhouse.io/landor",
-   "postings": 64,
+   "postings": 63,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "Monzo (https://boards.greenhouse.io/monzo)",
    "postings": 64,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "https://apply.workable.com/lokal-app",
@@ -2100,104 +2100,110 @@
    "seconds": 0.5
   },
   {
-   "source": "Modal (https://jobs.ashbyhq.com/modal)",
-   "postings": 70,
-   "error": null,
-   "seconds": 0.1
-  },
-  {
    "source": "Faire (https://boards.greenhouse.io/faire)",
    "postings": 70,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
+  },
+  {
+   "source": "Modal (https://jobs.ashbyhq.com/modal)",
+   "postings": 71,
+   "error": null,
+   "seconds": 0.1
   },
   {
    "source": "https://jobs.ashbyhq.com/lovable",
    "postings": 78,
    "error": null,
+   "seconds": 0.1
+  },
+  {
+   "source": "https://jobs.ashbyhq.com/elevenlabs",
+   "postings": 79,
+   "error": null,
    "seconds": 0.2
   },
   {
    "source": "https://boards.greenhouse.io/dropbox",
-   "postings": 78,
-   "error": null,
-   "seconds": 0.8
-  },
-  {
-   "source": "https://jobs.ashbyhq.com/elevenlabs",
    "postings": 80,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.7
   },
   {
    "source": "Together AI (https://boards.greenhouse.io/togetherai)",
    "postings": 81,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "Vercel (https://boards.greenhouse.io/vercel)",
    "postings": 81,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
+  },
+  {
+   "source": "Gusto (https://boards.greenhouse.io/gusto)",
+   "postings": 82,
+   "error": null,
+   "seconds": 0.4
   },
   {
    "source": "Supabase (https://jobs.ashbyhq.com/supabase)",
    "postings": 84,
    "error": null,
-   "seconds": 0.1
-  },
-  {
-   "source": "Gusto (https://boards.greenhouse.io/gusto)",
-   "postings": 84,
-   "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "https://jobs.ashbyhq.com/decagon",
    "postings": 86,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "Mercor (https://jobs.ashbyhq.com/mercor)",
-   "postings": 94,
+   "postings": 93,
    "error": null,
    "seconds": 0.2
+  },
+  {
+   "source": "Fireworks AI (https://jobs.ashbyhq.com/fireworks)",
+   "postings": 99,
+   "error": null,
+   "seconds": 0.3
   },
   {
    "source": "RemoteOK",
    "postings": 99,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "source": "LangChain (https://jobs.ashbyhq.com/langchain)",
    "postings": 100,
    "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "We Work Remotely",
-   "postings": 100,
-   "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "Jobicy",
    "postings": 100,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
-   "source": "Fireworks AI (https://jobs.ashbyhq.com/fireworks)",
-   "postings": 101,
+   "source": "We Work Remotely",
+   "postings": 100,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.6
   },
   {
    "source": "https://boards.greenhouse.io/twilio",
-   "postings": 106,
+   "postings": 107,
+   "error": null,
+   "seconds": 0.6
+  },
+  {
+   "source": "Klaviyo (https://boards.greenhouse.io/klaviyo)",
+   "postings": 113,
    "error": null,
    "seconds": 0.8
   },
@@ -2205,25 +2211,19 @@
    "source": "https://jobs.smartrecruiters.com/Freshworks",
    "postings": 114,
    "error": null,
-   "seconds": 0.6
-  },
-  {
-   "source": "Klaviyo (https://boards.greenhouse.io/klaviyo)",
-   "postings": 123,
-   "error": null,
-   "seconds": 0.4
+   "seconds": 0.8
   },
   {
    "source": "STAGE (https://boards.greenhouse.io/stage)",
    "postings": 124,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "source": "Plaid (https://jobs.ashbyhq.com/plaid)",
-   "postings": 129,
+   "postings": 127,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "https://jobs.ashbyhq.com/cohere",
@@ -2235,7 +2235,7 @@
    "source": "Sezzle (https://boards.greenhouse.io/sezzle)",
    "postings": 140,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "source": "Scale AI (https://boards.greenhouse.io/scaleai)",
@@ -2253,31 +2253,31 @@
    "source": "Figma (https://boards.greenhouse.io/figma)",
    "postings": 152,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "source": "Intercom (https://boards.greenhouse.io/intercom)",
    "postings": 158,
    "error": null,
-   "seconds": 0.4
-  },
-  {
-   "source": "Notion (https://jobs.ashbyhq.com/notion)",
-   "postings": 174,
-   "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "source": "https://boards.greenhouse.io/reddit",
    "postings": 174,
    "error": null,
-   "seconds": 0.8
+   "seconds": 1.1
+  },
+  {
+   "source": "Notion (https://jobs.ashbyhq.com/notion)",
+   "postings": 176,
+   "error": null,
+   "seconds": 0.3
   },
   {
    "source": "https://jobs.ashbyhq.com/ramp",
    "postings": 181,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "https://jobs.lever.co/paytm",
@@ -2287,15 +2287,15 @@
   },
   {
    "source": "https://boards.greenhouse.io/airbnb",
-   "postings": 193,
+   "postings": 195,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "source": "https://boards.greenhouse.io/robinhood",
-   "postings": 214,
+   "postings": 216,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "source": "https://boards.greenhouse.io/coinbase",
@@ -2305,81 +2305,81 @@
   },
   {
    "source": "https://boards.greenhouse.io/gitlab",
-   "postings": 229,
+   "postings": 230,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "source": "Rubrik (https://boards.greenhouse.io/rubrik)",
    "postings": 238,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "source": "Brex (https://boards.greenhouse.io/brex)",
-   "postings": 280,
+   "postings": 283,
    "error": null,
-   "seconds": 0.9
+   "seconds": 1.1
   },
   {
    "source": "https://jobs.lever.co/palantir",
    "postings": 315,
    "error": null,
-   "seconds": 0.9
+   "seconds": 1.5
   },
   {
    "source": "https://boards.greenhouse.io/canonical",
    "postings": 319,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "source": "https://jobs.ashbyhq.com/harvey",
-   "postings": 321,
+   "postings": 320,
    "error": null,
    "seconds": 0.4
   },
   {
    "source": "https://boards.greenhouse.io/datadog",
-   "postings": 392,
+   "postings": 395,
    "error": null,
-   "seconds": 1.6
+   "seconds": 2.1
   },
   {
    "source": "https://boards.greenhouse.io/mongodb",
-   "postings": 453,
+   "postings": 448,
    "error": null,
    "seconds": 1.6
   },
   {
    "source": "https://boards.greenhouse.io/cloudflare",
-   "postings": 556,
+   "postings": 558,
    "error": null,
-   "seconds": 1.9
+   "seconds": 3.6
   },
   {
-   "source": "https://boards.greenhouse.io/anthropic",
-   "postings": 725,
+   "source": "https://boards.greenhouse.io/databricks",
+   "postings": 729,
+   "error": null,
+   "seconds": 1.8
+  },
+  {
+   "source": "https://boards.greenhouse.io/stripe",
+   "postings": 730,
    "error": null,
    "seconds": 2.0
   },
   {
-   "source": "https://boards.greenhouse.io/databricks",
-   "postings": 730,
+   "source": "https://boards.greenhouse.io/anthropic",
+   "postings": 732,
    "error": null,
-   "seconds": 1.2
-  },
-  {
-   "source": "https://boards.greenhouse.io/stripe",
-   "postings": 733,
-   "error": null,
-   "seconds": 1.3
+   "seconds": 3.1
   },
   {
    "source": "https://jobs.ashbyhq.com/openai",
-   "postings": 896,
+   "postings": 892,
    "error": null,
-   "seconds": 1.1
+   "seconds": 1.9
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22 03:12 IST",
+"updated": "2026-12-22 13:05 IST",
 "count": 278,
 "dropped": [
 {
@@ -81,14 +81,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Data Scien",
 "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002"
-},
-{
-"title": "Data Science PhD Intern",
-"company": "Instacart",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Data Scien",
-"url": "https://jobicy.com/jobs/170237-data-science-phd-intern"
 },
 {
 "title": "Data Science Intern",
@@ -195,6 +187,14 @@
 "url": "https://himalayas.app/companies/relief-international/jobs/hr-intern-support-refugee-application-process-afghanistan?utm_source=api"
 },
 {
+"title": "Human Resources Virtual internship",
+"company": "Jobs for Humanity",
+"location": "France",
+"source": "Himalayas",
+"why": "excluded word: Human Resources",
+"url": "https://himalayas.app/companies/jobsforlebanon/jobs/human-resources-virtual-internship?utm_source=api"
+},
+{
 "title": "Human Resources (HR) Intern (Paid - India/Remote)",
 "company": "Peakflo",
 "location": "India",
@@ -217,6 +217,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Legal",
 "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
+},
+{
+"title": "Legal Intern, Policy",
+"company": "Airbnb",
+"location": "United States",
+"source": "Greenhouse",
+"why": "excluded word: Legal",
+"url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658"
 },
 {
 "title": "Legal Intern, Privacy",
@@ -405,18 +413,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -613,18 +621,18 @@
 {
 "title": "Software Engineering Intern",
 "company": "Datadog",
-"location": "Paris, France",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
-},
-{
-"title": "Software Engineering Intern",
-"company": "Datadog",
 "location": "Madrid, Spain",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
+},
+{
+"title": "Software Engineering Intern",
+"company": "Datadog",
+"location": "Paris, France",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
 },
 {
 "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -1061,18 +1069,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1248,7 +1256,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
 },
 {
 "title": "Intern Program Manager (12 month contract)",
@@ -1256,7 +1264,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
 },
 {
 "title": "Product Manager Intern (2027) - Austin, TX",
@@ -1483,14 +1491,6 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
 },
 {
-"title": "Operations Internship (6 Months Internship)",
-"company": "Simplygood",
-"location": "Singapore",
-"source": "Himalayas",
-"why": "remote, but only for another region",
-"url": "https://himalayas.app/companies/simplygood/jobs/operations-internship-6-months-internship?utm_source=api"
-},
-{
 "title": "International Editor (Internship)",
 "company": "A.N. Publishing",
 "location": "United States",
@@ -1625,6 +1625,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551"
+},
+{
+"title": "Contact for the future Internship",
+"company": "Commerzbank AG",
+"location": "Poland",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/commerzbank-ag/jobs/contact-for-the-future-internship?utm_source=api"
 },
 {
 "title": "Product Design Intern (2027 Start)",
@@ -1789,18 +1797,18 @@
 {
 "title": "Springboard Internship - Creative 2D",
 "company": "Landor",
-"location": "Mumbai",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
-},
-{
-"title": "Springboard Internship - Creative 2D",
-"company": "Landor",
 "location": "Delhi",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
+},
+{
+"title": "Springboard Internship - Creative 2D",
+"company": "Landor",
+"location": "Mumbai",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
 },
 {
 "title": "BDR intern",
@@ -1841,14 +1849,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/mendelia/jobs/intern?utm_source=api"
-},
-{
-"title": "Business & Finance Professional Internship",
-"company": "Metasys",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/metasys/jobs/business-finance-professional-internship?utm_source=api"
 },
 {
 "title": "Tech Ops Internship",
@@ -2123,12 +2123,12 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
 },
 {
-"title": "Marketing Internship - Content Creation (6 Months Internship)",
-"company": "Simplygood",
-"location": "Singapore",
+"title": "Internship",
+"company": "Shape 404",
+"location": "Croatia",
 "source": "Himalayas",
 "why": "role not in your list",
-"url": "https://himalayas.app/companies/simplygood/jobs/marketing-internship-content-creation-6-months-internship?utm_source=api"
+"url": "https://himalayas.app/companies/shape-404/jobs/internship-3431840349?utm_source=api"
 },
 {
 "title": "Product Design Intern",
