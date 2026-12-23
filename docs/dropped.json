@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23 01:27 IST",
-"count": 274,
+"updated": "2026-12-23 12:47 IST",
+"count": 277,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -381,18 +381,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333122"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333122"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -537,6 +537,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Security",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
+},
+{
+"title": "Security Risk Management Intern (Summer 2027)",
+"company": "Robinhood",
+"location": "Menlo Park, CA",
+"source": "Greenhouse",
+"why": "excluded word: Security",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970"
 },
 {
 "title": "Software Engineer, Internship - 2027",
@@ -1061,18 +1069,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1085,18 +1093,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1483,12 +1491,28 @@
 "url": "https://himalayas.app/companies/acklen-avenue/jobs/internship?utm_source=api"
 },
 {
+"title": "Regional Network Management Intern Francophone Africa",
+"company": "Aflatoun International",
+"location": "Algeria | Angola | Benin | Botswana | British Indian Ocean Territory | Burkina Faso | Burundi | Cabo Verde | Cameroon | Central African Republic | Chad | Comoros | Congo | Congo, The Democratic Republic of the | Côte d'Ivoire | Djibouti | Egypt | Equatorial Guinea | Eritrea | Eswatini | Ethiopia | Gabon | Gambia | Ghana | Guinea | Guinea-Bissau | Kenya | Lesotho | Liberia | Libya | Madagascar | Malawi | Mali | Mauritania | Mauritius | Mayotte | Morocco | Mozambique | Namibia | Niger | Nigeria | Rwanda | Réunion | Saint Helena, Ascension and Tristan da Cunha | Sao Tome and Principe | Senegal | Seychelles | Sierra Leone | Somalia | South Africa | South Sudan | Sudan | Tanzania | Togo | Tunisia | Uganda | Western Sahara | Zambia | Zimbabwe",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-francophone-africa?utm_source=api"
+},
+{
 "title": "Regional Network Management Intern – Middle East & North Africa (MENA)",
 "company": "Aflatoun International",
 "location": "Afghanistan | Albania | Algeria | Andorra | Angola | Antarctica | Armenia | Austria | Azerbaijan | Bahrain | Belarus | Belgium | Benin | Bosnia and Herzegovina | Botswana | Bouvet Island | Bulgaria | Burkina Faso | Burundi | Cabo Verde | Cameroon | Central African Republic | Chad | Comoros | Congo | Congo, The Democratic Republic of the | Cook Islands | Croatia | Curaçao | Cyprus | Czechia | Côte d'Ivoire | Denmark | Djibouti | Egypt | Equatorial Guinea | Eritrea | Estonia | Eswatini | Ethiopia | Faroe Islands | Finland | France | French Guiana | French Southern Territories | Gabon | Gambia | Georgia | Germany | Ghana | Gibraltar | Greece | Greenland | Guadeloupe | Guernsey | Guinea | Guinea-Bissau | Heard Island and McDonald Islands | Holy See (Vatican City State) | Hungary | Iceland | Iran | Iraq | Ireland | Isle of Man | Israel | Italy | Jersey | Jordan | Kazakhstan | Kenya | Kosovo | Kuwait | Kyrgyzstan | Latvia | Lebanon | Lesotho | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Madagascar | Malawi | Mali | Malta | Martinique | Mauritania | Mauritius | Mayotte | Moldova | Monaco | Montenegro | Morocco | Mozambique | Namibia | Netherlands | Niger | Nigeria | North Macedonia | Norway | Oman | Palestine, State of | Poland | Portugal | Qatar | Romania | Rwanda | Réunion | Saint Barthélemy | Saint Helena, Ascension and Tristan da Cunha | Saint Martin (French part) | Saint Pierre and Miquelon | San Marino | Sao Tome and Principe | Saudi Arabia | Senegal | Serbia | Seychelles | Sierra Leone | Sint Maarten (Dutch part) | Slovakia | Slovenia | Somalia | South Africa | South Sudan | Spain | Sudan | Svalbard and Jan Mayen | Sweden | Switzerland | Syrian Arab Republic | Tajikistan | Tanzania | Togo | Tunisia | Turkey | Turkmenistan | Uganda | Ukraine | United Arab Emirates | United Kingdom | Uzbekistan | Western Sahara | Yemen | Zambia | Zimbabwe | Åland Islands",
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-middle-east-north-africa-mena?utm_source=api"
+},
+{
+"title": "Regional Network Management Intern Asia",
+"company": "Aflatoun International",
+"location": "Afghanistan | Armenia | Azerbaijan | Bahrain | Bangladesh | Bhutan | Brunei Darussalam | Cambodia | China | Georgia | Hong Kong | India | Indonesia | Iran | Iraq | Israel | Japan | Jordan | Kazakhstan | Kuwait | Kyrgyzstan | Lao People's Democratic Republic | Lebanon | Macao | Malaysia | Maldives | Mongolia | Myanmar | Nepal | Oman | Pakistan | Palestine, State of | Philippines | Qatar | Russian Federation | Saudi Arabia | Singapore | South Korea | Sri Lanka | Syrian Arab Republic | Taiwan | Tajikistan | Thailand | Timor-Leste | Turkey | Turkmenistan | United Arab Emirates | Uzbekistan | Vietnam | Yemen",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-asia?utm_source=api"
 },
 {
 "title": "Europe and Central Asia (ECA) Regional Network Management Intern",
@@ -1545,14 +1569,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/braathe-enterprises/jobs/virtual-journalism-internship-6215884752?utm_source=api"
-},
-{
-"title": "Oracle Fusion Supply Chain Management Intern - Summer 2027",
-"company": "CACI International Inc",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/caci-international-inc/jobs/oracle-fusion-supply-chain-management-intern-summer-2027?utm_source=api"
 },
 {
 "title": "Internship (6 months) – Global Client Solutions – Singapore",
@@ -1665,14 +1681,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002"
-},
-{
-"title": "Search Engine Optimization Intern (Spring 2027)",
-"company": "Dyverse",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/dyverse/jobs/search-engine-optimization-intern-spring-2027?utm_source=api"
 },
 {
 "title": "Intern System Administrator (Volunteer)",
@@ -1851,20 +1859,28 @@
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946"
 },
 {
+"title": "2027 - Sales Intern, US",
+"company": "MongoDB",
+"location": "Austin; New York City",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8446166"
+},
+{
+"title": "Sales Intern",
+"company": "MongoDB",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
+},
+{
 "title": "Product Design Intern (Summer 2027)",
 "company": "notion",
 "location": "New York, New York",
 "source": "Ashby",
 "why": "role not in your list",
 "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
-},
-{
-"title": "Summer Internship 2027",
-"company": "OFR Consultants Limited",
-"location": "United Kingdom",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/ofr-consultants-limited/jobs/summer-internship-2027?utm_source=api"
 },
 {
 "title": "Finance Operator Intern",
@@ -2027,6 +2043,14 @@
 "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091"
 },
 {
+"title": "Don’t you see the internship opportunity you’re looking for? Don't worry! Your C",
+"company": "Saphetor",
+"location": "Greece",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/saphetor/jobs/don-t-you-see-the-internship-opportunity-you-re-looking-for-don-t-worry-your-c?utm_source=api"
+},
+{
 "title": "Data & Insights Intern (AMS)",
 "company": "scaler",
 "location": "Amsterdam (Hybrid)",
@@ -2101,18 +2125,18 @@
 {
 "title": "Product Design Intern",
 "company": "Stripe",
-"location": "San Francisco, Seattle, New York City",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332681"
-},
-{
-"title": "Product Design Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "San Francisco, Seattle, New York City",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332681"
 },
 {
 "title": "Communications Intern",
