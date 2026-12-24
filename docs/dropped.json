@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24 12:58 IST",
-"count": 274,
+"updated": "2026-12-25 01:04 IST",
+"count": 278,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -9,14 +9,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Accounting",
 "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991"
-},
-{
-"title": "Industrial Trainee - Finance & Accounting",
-"company": "Sigmoid",
-"location": "Bengaluru, Karnataka, India",
-"source": "Greenhouse",
-"why": "excluded word: Accounting",
-"url": "https://job-boards.greenhouse.io/sigmoid/jobs/8713069002"
 },
 {
 "title": "Internal Audit Intern",
@@ -49,14 +41,6 @@
 "source": "Ashby",
 "why": "excluded word: Backend",
 "url": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92"
-},
-{
-"title": "Backend Interns",
-"company": "TrueFoundry",
-"location": "India",
-"source": "Greenhouse",
-"why": "excluded word: Backend",
-"url": "https://app.careerpuck.com/job-board/truefoundry/job/5126892008?gh_jid=5126892008"
 },
 {
 "title": "Data Science Intern, Guest & Host (PhD)",
@@ -139,14 +123,6 @@
 "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5"
 },
 {
-"title": "Data Engineering Intern",
-"company": "ANGI",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Engineer",
-"url": "https://jobicy.com/jobs/170963-data-engineering-intern-2"
-},
-{
 "title": "Forward Deployed Engineer Intern (HR Technology)",
 "company": "Coinbase",
 "location": "Hybrid - New York, NY",
@@ -177,14 +153,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Engineer",
 "url": "https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223"
-},
-{
-"title": "Frontend Intern",
-"company": "TrueFoundry",
-"location": "Bengaluru",
-"source": "Greenhouse",
-"why": "excluded word: Frontend",
-"url": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008"
 },
 {
 "title": "HR Intern: Support Refugee Application Process – Afghanistan",
@@ -249,6 +217,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Legal",
 "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
+},
+{
+"title": "Legal Intern, Contracts - Spring 2027",
+"company": "Golden Hippo",
+"location": "USA",
+"source": "Jobicy",
+"why": "excluded word: Legal",
+"url": "https://jobicy.com/jobs/171229-legal-intern-contracts-spring-2027"
 },
 {
 "title": "Commercial Legal Intern",
@@ -371,14 +347,6 @@
 "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441"
 },
 {
-"title": "Machine Learning Engineer, PhD Intern",
-"company": "Instacart",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Machine Learning",
-"url": "https://jobicy.com/jobs/170839-machine-learning-engineer-phd-intern"
-},
-{
 "title": "Internship - Search Machine Learning Engineer",
 "company": "perplexity",
 "location": "Belgrade",
@@ -405,18 +373,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333074"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333074"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -429,18 +397,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -477,18 +445,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Sales Development Intern, Services, France",
@@ -521,6 +489,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Security",
 "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"
+},
+{
+"title": "Cyber Security Intern (contract)",
+"company": "Labelbox",
+"location": "USA",
+"source": "Jobicy",
+"why": "excluded word: Security",
+"url": "https://jobicy.com/jobs/171046-cyber-security-intern-contract"
 },
 {
 "title": "Information Security Engineer, Internship",
@@ -1139,6 +1115,14 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8097801"
 },
 {
+"title": "Software Engineer Intern",
+"company": "weekdayworks",
+"location": "Bengaluru",
+"source": "Lever",
+"why": "excluded word: Software",
+"url": "https://jobs.lever.co/weekdayworks/a86efff4-1c2e-43fc-8ecb-dc8f873db2f1"
+},
+{
 "title": "Intern - Talent Acquisition",
 "company": "paytm",
 "location": "Gurugram, Haryana | Noida, Uttar Pradesh",
@@ -1211,6 +1195,14 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7712139003"
 },
 {
+"title": "Talent Operations Intern",
+"company": "weekdayworks",
+"location": "India",
+"source": "Lever",
+"why": "excluded word: Talent",
+"url": "https://jobs.lever.co/weekdayworks/d56737af-cbf0-4e8f-afcd-e30df76c092f"
+},
+{
 "title": "Tax Information Reporting Intern",
 "company": "Coinbase",
 "location": "Hybrid - New York, NY",
@@ -1248,7 +1240,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
 },
 {
 "title": "Intern Program Manager (12 month contract)",
@@ -1256,7 +1248,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
 },
 {
 "title": "Product Manager Intern (2027) - Austin, TX",
@@ -1381,18 +1373,10 @@
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
 "company": "Sezzle",
-"location": "Chile",
+"location": "Peru",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195987003"
-},
-{
-"title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
-"company": "Sezzle",
-"location": "Argentina",
-"source": "Greenhouse",
-"why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195970003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009616003"
 },
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
@@ -1401,14 +1385,6 @@
 "source": "Greenhouse",
 "why": "on-site outside India",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8009621003"
-},
-{
-"title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
-"company": "Sezzle",
-"location": "Peru",
-"source": "Greenhouse",
-"why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009616003"
 },
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
@@ -1427,12 +1403,20 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8196559003"
 },
 {
-"title": "IT Operations Intern",
+"title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
 "company": "Sezzle",
-"location": "Peru",
+"location": "Chile",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7907182003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195987003"
+},
+{
+"title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+"company": "Sezzle",
+"location": "Argentina",
+"source": "Greenhouse",
+"why": "on-site outside India",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195970003"
 },
 {
 "title": "IT Operations Intern",
@@ -1441,6 +1425,14 @@
 "source": "Greenhouse",
 "why": "on-site outside India",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7504352003"
+},
+{
+"title": "IT Operations Intern",
+"company": "Sezzle",
+"location": "Peru",
+"source": "Greenhouse",
+"why": "on-site outside India",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7907182003"
 },
 {
 "title": "Finance & Strategy Intern",
@@ -1705,6 +1697,14 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/get-engaged/jobs/internship?utm_source=api"
+},
+{
+"title": "Copywriter Intern - Spring 2027",
+"company": "Golden Hippo",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/171218-copywriter-intern-spring-2027"
 },
 {
 "title": "Virtual Services Intern",
@@ -2069,10 +2069,10 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Mexico",
+"location": "Peru",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
 },
 {
 "title": "Graphic Design Intern",
@@ -2085,18 +2085,10 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Peru",
+"location": "Mexico",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
-"location": "Bogota, Colombia",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
 },
 {
 "title": "Graphic Design Intern",
@@ -2107,12 +2099,12 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195951003"
 },
 {
-"title": "Product Data Intern",
+"title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Peru",
+"location": "Bogota, Colombia",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
 },
 {
 "title": "Product Data Intern",
@@ -2121,6 +2113,14 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
+},
+{
+"title": "Product Data Intern",
+"company": "Sezzle",
+"location": "Peru",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
 },
 {
 "title": "Internship",
@@ -2185,6 +2185,38 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/walmart-com/jobs/usa-corporate-intern?utm_source=api"
+},
+{
+"title": "Data Entry Intern",
+"company": "weekdayworks",
+"location": "Bengaluru",
+"source": "Lever",
+"why": "role not in your list",
+"url": "https://jobs.lever.co/weekdayworks/1fc8b30b-8e31-41f0-a449-5c7f25577a3a"
+},
+{
+"title": "Interview Coordination & No-Show Specialist Intern",
+"company": "weekdayworks",
+"location": "India",
+"source": "Lever",
+"why": "role not in your list",
+"url": "https://jobs.lever.co/weekdayworks/ad3f0bf2-d7e7-4efd-875b-56bc2f2b911f"
+},
+{
+"title": "Sales Intern",
+"company": "weekdayworks",
+"location": "Bengaluru",
+"source": "Lever",
+"why": "role not in your list",
+"url": "https://jobs.lever.co/weekdayworks/410b947e-f5f8-47af-82cd-20fb4df085e4"
+},
+{
+"title": "SDR Intern",
+"company": "weekdayworks",
+"location": "Bengaluru",
+"source": "Lever",
+"why": "role not in your list",
+"url": "https://jobs.lever.co/weekdayworks/ed366116-2c23-48a9-9c8f-a6d46686ee67"
 },
 {
 "title": "Intern - People Partner",
