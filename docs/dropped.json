@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24 01:08 IST",
-"count": 281,
+"updated": "2026-12-24 12:58 IST",
+"count": 274,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -137,6 +137,14 @@
 "source": "Lever",
 "why": "excluded word: Designer",
 "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5"
+},
+{
+"title": "Data Engineering Intern",
+"company": "ANGI",
+"location": "USA",
+"source": "Jobicy",
+"why": "excluded word: Engineer",
+"url": "https://jobicy.com/jobs/170963-data-engineering-intern-2"
 },
 {
 "title": "Forward Deployed Engineer Intern (HR Technology)",
@@ -513,14 +521,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Security",
 "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"
-},
-{
-"title": "Security Engineer Internship",
-"company": "Metasys",
-"location": "United States",
-"source": "Himalayas",
-"why": "excluded word: Security",
-"url": "https://himalayas.app/companies/metasys/jobs/security-engineer-internship?utm_source=api"
 },
 {
 "title": "Information Security Engineer, Internship",
@@ -1139,14 +1139,6 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8097801"
 },
 {
-"title": "Software Engineer Intern",
-"company": "weekdayworks",
-"location": "Bengaluru",
-"source": "Lever",
-"why": "excluded word: Software",
-"url": "https://jobs.lever.co/weekdayworks/a86efff4-1c2e-43fc-8ecb-dc8f873db2f1"
-},
-{
 "title": "Intern - Talent Acquisition",
 "company": "paytm",
 "location": "Gurugram, Haryana | Noida, Uttar Pradesh",
@@ -1219,28 +1211,12 @@
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7712139003"
 },
 {
-"title": "Talent Operations Intern",
-"company": "weekdayworks",
-"location": "India",
-"source": "Lever",
-"why": "excluded word: Talent",
-"url": "https://jobs.lever.co/weekdayworks/d56737af-cbf0-4e8f-afcd-e30df76c092f"
-},
-{
 "title": "Tax Information Reporting Intern",
 "company": "Coinbase",
 "location": "Hybrid - New York, NY",
 "source": "Greenhouse",
 "why": "excluded word: Tax",
 "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241"
-},
-{
-"title": "Tax Operations Intern",
-"company": "Coinbase",
-"location": "Hybrid - New York, NY",
-"source": "Greenhouse",
-"why": "excluded word: Tax",
-"url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453"
 },
 {
 "title": "2027 - Tax Intern, New York City",
@@ -1272,7 +1248,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
 },
 {
 "title": "Intern Program Manager (12 month contract)",
@@ -1280,7 +1256,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
 },
 {
 "title": "Product Manager Intern (2027) - Austin, TX",
@@ -1305,14 +1281,6 @@
 "source": "Greenhouse",
 "why": "on-site outside India",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914"
-},
-{
-"title": "Associate Product Manager Intern",
-"company": "Coinbase",
-"location": "Hybrid - San Francisco, CA",
-"source": "Greenhouse",
-"why": "on-site outside India",
-"url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
 },
 {
 "title": "Institutional Operations Intern",
@@ -1595,6 +1563,14 @@
 "url": "https://himalayas.app/companies/arsiem/jobs/skillbridge-internship-5458371758?utm_source=api"
 },
 {
+"title": "India Intern",
+"company": "BowerGroupAsia",
+"location": "India",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/bowergroupasia/jobs/india-intern?utm_source=api"
+},
+{
 "title": "Virtual Journalism Internship",
 "company": "Braathe Enterprises",
 "location": "United States",
@@ -1633,14 +1609,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447"
-},
-{
-"title": "People Analytics Intern",
-"company": "Coinbase",
-"location": "Hybrid - New York, NY",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517"
 },
 {
 "title": "Policy Intern",
@@ -1805,18 +1773,18 @@
 {
 "title": "Springboard Internship - Creative 2D",
 "company": "Landor",
-"location": "Delhi",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
-},
-{
-"title": "Springboard Internship - Creative 2D",
-"company": "Landor",
 "location": "Mumbai",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
+},
+{
+"title": "Springboard Internship - Creative 2D",
+"company": "Landor",
+"location": "Delhi",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
 },
 {
 "title": "BDR intern",
@@ -1905,6 +1873,14 @@
 "source": "Ashby",
 "why": "role not in your list",
 "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
+},
+{
+"title": "Summer Internship 2027",
+"company": "OFR Consultants Limited",
+"location": "United Kingdom",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/ofr-consultants-limited/jobs/summer-internship-2027?utm_source=api"
 },
 {
 "title": "Finance Operator Intern",
@@ -2209,38 +2185,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/walmart-com/jobs/usa-corporate-intern?utm_source=api"
-},
-{
-"title": "Data Entry Intern",
-"company": "weekdayworks",
-"location": "Bengaluru",
-"source": "Lever",
-"why": "role not in your list",
-"url": "https://jobs.lever.co/weekdayworks/1fc8b30b-8e31-41f0-a449-5c7f25577a3a"
-},
-{
-"title": "Interview Coordination & No-Show Specialist Intern",
-"company": "weekdayworks",
-"location": "India",
-"source": "Lever",
-"why": "role not in your list",
-"url": "https://jobs.lever.co/weekdayworks/ad3f0bf2-d7e7-4efd-875b-56bc2f2b911f"
-},
-{
-"title": "Sales Intern",
-"company": "weekdayworks",
-"location": "Bengaluru",
-"source": "Lever",
-"why": "role not in your list",
-"url": "https://jobs.lever.co/weekdayworks/410b947e-f5f8-47af-82cd-20fb4df085e4"
-},
-{
-"title": "SDR Intern",
-"company": "weekdayworks",
-"location": "Bengaluru",
-"source": "Lever",
-"why": "role not in your list",
-"url": "https://jobs.lever.co/weekdayworks/ed366116-2c23-48a9-9c8f-a6d46686ee67"
 },
 {
 "title": "Intern - People Partner",
