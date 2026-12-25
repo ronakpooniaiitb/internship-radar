@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-25 13:12 IST",
-"count": 277,
+"updated": "2026-12-26 00:51 IST",
+"count": 275,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -217,14 +217,6 @@
 "source": "Greenhouse",
 "why": "excluded word: Legal",
 "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
-},
-{
-"title": "Legal Intern, Contracts - Spring 2027",
-"company": "Golden Hippo",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Legal",
-"url": "https://jobicy.com/jobs/171229-legal-intern-contracts-spring-2027"
 },
 {
 "title": "Commercial Legal Intern",
@@ -1443,6 +1435,14 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
 },
 {
+"title": "Founder Associate Intern (AI-First Startup)",
+"company": "HeyEla AI AG",
+"location": "Zürich",
+"source": "Arbeitnow",
+"why": "remote, but only for another region",
+"url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965"
+},
+{
 "title": "Business Development Intern",
 "company": "IN-VR",
 "location": "Brazil",
@@ -1691,14 +1691,6 @@
 "url": "https://himalayas.app/companies/get-engaged/jobs/internship?utm_source=api"
 },
 {
-"title": "Copywriter Intern - Spring 2027",
-"company": "Golden Hippo",
-"location": "USA",
-"source": "Jobicy",
-"why": "role not in your list",
-"url": "https://jobicy.com/jobs/171218-copywriter-intern-spring-2027"
-},
-{
 "title": "Virtual Services Intern",
 "company": "International Rescue Committee",
 "location": "United States",
@@ -1801,14 +1793,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/mendelia/jobs/intern?utm_source=api"
-},
-{
-"title": "Tech Ops Internship",
-"company": "Metasys",
-"location": "United States",
-"source": "Himalayas",
-"why": "role not in your list",
-"url": "https://himalayas.app/companies/metasys/jobs/tech-ops-internship?utm_source=api"
 },
 {
 "title": "Free Internship 2021",
@@ -2043,6 +2027,14 @@
 "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091"
 },
 {
+"title": "Don’t you see the internship opportunity you’re looking for? Don't worry! Your C",
+"company": "Saphetor",
+"location": "Greece",
+"source": "Himalayas",
+"why": "role not in your list",
+"url": "https://himalayas.app/companies/saphetor/jobs/don-t-you-see-the-internship-opportunity-you-re-looking-for-don-t-worry-your-c?utm_source=api"
+},
+{
 "title": "Data & Insights Intern (AMS)",
 "company": "scaler",
 "location": "Amsterdam (Hybrid)",
@@ -2153,14 +2145,6 @@
 "source": "Himalayas",
 "why": "role not in your list",
 "url": "https://himalayas.app/companies/tinymind-labs/jobs/internship?utm_source=api"
-},
-{
-"title": "Applied Scientist Intern",
-"company": "Upstart",
-"location": "USA",
-"source": "Jobicy",
-"why": "role not in your list",
-"url": "https://jobicy.com/jobs/171284-applied-scientist-intern-3"
 },
 {
 "title": "DoD SkillBridge - IT/Cybersecurity SkillBridge Internship​",
