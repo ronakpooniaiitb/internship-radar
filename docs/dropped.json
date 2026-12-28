@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-28 00:00 IST",
-"count": 277,
+"updated": "2026-12-28 13:41 IST",
+"count": 278,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -339,14 +339,6 @@
 "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441"
 },
 {
-"title": "Machine Learning PhD Intern, Economics",
-"company": "Instacart",
-"location": "USA",
-"source": "Jobicy",
-"why": "excluded word: Machine Learning",
-"url": "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics"
-},
-{
 "title": "Internship - Search Machine Learning Engineer",
 "company": "perplexity",
 "location": "Belgrade",
@@ -373,18 +365,18 @@
 {
 "title": "Master's Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
-"source": "Greenhouse",
-"why": "excluded word: Machine Learning",
-"url": "https://stripe.com/jobs/search?gh_jid=8333074"
-},
-{
-"title": "Master's Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: Machine Learning",
 "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: Machine Learning",
+"url": "https://stripe.com/jobs/search?gh_jid=8333074"
 },
 {
 "title": "PhD GenAI Research Scientist Intern",
@@ -397,18 +389,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -445,18 +437,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "San Francisco, New York City, Seattle",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328662"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "Toronto",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328664"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "San Francisco, New York City, Seattle",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328662"
 },
 {
 "title": "Sales Development Intern, Services, France",
@@ -613,18 +605,18 @@
 {
 "title": "Software Engineering Intern",
 "company": "Datadog",
-"location": "Paris, France",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
-},
-{
-"title": "Software Engineering Intern",
-"company": "Datadog",
 "location": "Madrid, Spain",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
+},
+{
+"title": "Software Engineering Intern",
+"company": "Datadog",
+"location": "Paris, France",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
 },
 {
 "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -657,6 +649,14 @@
 "source": "Ashby",
 "why": "excluded word: Software",
 "url": "https://jobs.ashbyhq.com/mercor/de3025e5-10ca-4d55-b688-eff0e647ac8d"
+},
+{
+"title": "Software Development Engineer -Intern",
+"company": "mindtickle",
+"location": "Pune, Maharashtra",
+"source": "Lever",
+"why": "excluded word: Software",
+"url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
 },
 {
 "title": "2027 - Summer Software Engineer Intern, Dublin",
@@ -1061,18 +1061,18 @@
 {
 "title": "Software Engineer, Intern",
 "company": "Stripe",
-"location": "Singapore",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130883"
-},
-{
-"title": "Software Engineer, Intern",
-"company": "Stripe",
 "location": "London",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+},
+{
+"title": "Software Engineer, Intern",
+"company": "Stripe",
+"location": "Singapore",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130883"
 },
 {
 "title": "Software Engineer, Intern",
@@ -1085,18 +1085,18 @@
 {
 "title": "Software Engineer, Intern (Summer)",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805"
-},
-{
-"title": "Software Engineer, Intern (Summer)",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+},
+{
+"title": "Software Engineer, Intern (Summer)",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805"
 },
 {
 "title": "Software Engineer, Intern (Summer or Winter)",
@@ -1240,7 +1240,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
 },
 {
 "title": "Intern Program Manager (12 month contract)",
@@ -1248,7 +1248,7 @@
 "location": "Hybrid",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
 },
 {
 "title": "Product Manager Intern (2027) - Austin, TX",
@@ -1449,6 +1449,14 @@
 "source": "Greenhouse",
 "why": "on-site outside India",
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
+},
+{
+"title": "Praktikant Consulting (w/m/d) | Headquarter Hamburg und Stuttgart",
+"company": "enomyc GmbH",
+"location": "Homeoffice",
+"source": "Arbeitnow",
+"why": "remote, but only for another region",
+"url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915"
 },
 {
 "title": "Founder Associate Intern (AI-First Startup)",
@@ -2125,18 +2133,18 @@
 {
 "title": "Product Design Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://stripe.com/jobs/search?gh_jid=8332683"
-},
-{
-"title": "Product Design Intern",
-"company": "Stripe",
 "location": "San Francisco, Seattle, New York City",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://stripe.com/jobs/search?gh_jid=8332681"
+},
+{
+"title": "Product Design Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://stripe.com/jobs/search?gh_jid=8332683"
 },
 {
 "title": "Communications Intern",
