@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-01 13:55 IST",
-"count": 260,
+"updated": "2027-01-02 02:24 IST",
+"count": 267,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -121,6 +121,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Engineer",
 "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510"
+},
+{
+"title": "Summer Internship: Solutions Engineering",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "excluded word: Engineer",
+"url": "https://jobicy.com/jobs/174272-summer-internship-solutions-engineering"
 },
 {
 "title": "Research Engineer Intern - Environments, Data and Post-Training",
@@ -521,6 +529,14 @@
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211"
+},
+{
+"title": "Summer Internship - Data Center AI and Software Development",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "excluded word: Software",
+"url": "https://jobicy.com/jobs/174258-summer-internship-data-center-ai-and-software-development"
 },
 {
 "title": "Software Engineering Intern (2027)",
@@ -1371,6 +1387,14 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8186442"
 },
 {
+"title": "Summer Internship - Business Development",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "remote, but only for another region",
+"url": "https://jobicy.com/jobs/174255-summer-internship-business-development"
+},
+{
 "title": "Founder Associate Intern (AI-First Startup)",
 "company": "HeyEla AI AG",
 "location": "London",
@@ -1545,6 +1569,38 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556"
+},
+{
+"title": "Summer Internship: Partner Event Marketing",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/174270-summer-internship-partner-event-marketing"
+},
+{
+"title": "Summer Internship: Business Intelligence & Data Analytics",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/174267-summer-internship-business-intelligence-data-analytics"
+},
+{
+"title": "Summer Internship - Marketing",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/174264-summer-internship-marketing"
+},
+{
+"title": "Summer Internship - IT Project Management / Analyst",
+"company": "Cologix, Inc.",
+"location": "USA",
+"source": "Jobicy",
+"why": "role not in your list",
+"url": "https://jobicy.com/jobs/174261-summer-internship-it-project-management-analyst"
 },
 {
 "title": "Contact for the future Internship",
