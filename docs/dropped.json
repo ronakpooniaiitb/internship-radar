@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-01 02:05 IST",
-"count": 275,
+"updated": "2027-01-01 13:55 IST",
+"count": 260,
 "dropped": [
 {
 "title": "Accounting Intern",
@@ -25,14 +25,6 @@
 "source": "Himalayas",
 "why": "excluded word: Audit",
 "url": "https://himalayas.app/companies/panasonic/jobs/internal-audit-intern?utm_source=api"
-},
-{
-"title": "Internal Audit Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Chicago, IL; Menlo Park, CA",
-"source": "Greenhouse",
-"why": "excluded word: Audit",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547"
 },
 {
 "title": "Internship - Search Backend Infra Engineer",
@@ -243,22 +235,6 @@
 "url": "https://himalayas.app/companies/muon-space/jobs/legal-intern-summer-2027?utm_source=api"
 },
 {
-"title": "Corporate and Commercial Legal Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Washington, DC",
-"source": "Greenhouse",
-"why": "excluded word: Legal",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840"
-},
-{
-"title": "Crypto Legal Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Washington, DC",
-"source": "Greenhouse",
-"why": "excluded word: Legal",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792"
-},
-{
 "title": "Legal Intern (Practicante / Becario de Derecho)",
 "company": "Sezzle",
 "location": "Mexico, Remote",
@@ -389,18 +365,18 @@
 {
 "title": "Research Science Intern (PhD)",
 "company": "Datadog",
-"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-},
-{
-"title": "Research Science Intern (PhD)",
-"company": "Datadog",
 "location": "New York, New York, USA",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+},
+{
+"title": "Research Science Intern (PhD)",
+"company": "Datadog",
+"location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
 },
 {
 "title": "AI Research Intern (PhD)",
@@ -437,18 +413,18 @@
 {
 "title": "PhD Machine Learning Engineer, Intern",
 "company": "Stripe",
-"location": "Toronto",
-"source": "Greenhouse",
-"why": "excluded word: PhD",
-"url": "https://stripe.com/jobs/search?gh_jid=8328664"
-},
-{
-"title": "PhD Machine Learning Engineer, Intern",
-"company": "Stripe",
 "location": "San Francisco, New York City, Seattle",
 "source": "Greenhouse",
 "why": "excluded word: PhD",
 "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto",
+"source": "Greenhouse",
+"why": "excluded word: PhD",
+"url": "https://stripe.com/jobs/search?gh_jid=8328664"
 },
 {
 "title": "Sales Development Intern, Services, France",
@@ -513,22 +489,6 @@
 "source": "Workable",
 "why": "excluded word: Security",
 "url": "https://apply.workable.com/j/79BDD471DA"
-},
-{
-"title": "Enterprise Security Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Menlo Park, CA",
-"source": "Greenhouse",
-"why": "excluded word: Security",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
-},
-{
-"title": "Security Risk Management Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Menlo Park, CA",
-"source": "Greenhouse",
-"why": "excluded word: Security",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970"
 },
 {
 "title": "Software Engineer, Internship - 2027",
@@ -995,14 +955,6 @@
 "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8"
 },
 {
-"title": "Software Engineering Intern, iOS (Summer 2027)",
-"company": "Robinhood",
-"location": "Menlo Park, CA",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
-},
-{
 "title": "Software Engineer (CPD) - Winter Intern",
 "company": "Rubrik Job Board",
 "location": "Bangalore",
@@ -1029,18 +981,18 @@
 {
 "title": "Software Engineer Intern",
 "company": "Sezzle",
-"location": "Colombia, Remote",
-"source": "Greenhouse",
-"why": "excluded word: Software",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
-},
-{
-"title": "Software Engineer Intern",
-"company": "Sezzle",
 "location": "Peru",
 "source": "Greenhouse",
 "why": "excluded word: Software",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003"
+},
+{
+"title": "Software Engineer Intern",
+"company": "Sezzle",
+"location": "Colombia, Remote",
+"source": "Greenhouse",
+"why": "excluded word: Software",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
 },
 {
 "title": "High School Internship, Software Engineering (Summer 2027)",
@@ -1323,14 +1275,6 @@
 "url": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e"
 },
 {
-"title": "Corporate Treasury Operations Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "New York, NY; Washington, DC",
-"source": "Greenhouse",
-"why": "on-site outside India",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835"
-},
-{
 "title": "Product Management Intern (Identity Resilience), Summer 2027",
 "company": "Rubrik Job Board",
 "location": "Palo Alto, CA",
@@ -1349,10 +1293,10 @@
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
 "company": "Sezzle",
-"location": "Mexico",
+"location": "Colombia",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009621003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7116700003"
 },
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
@@ -1381,10 +1325,10 @@
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
 "company": "Sezzle",
-"location": "Colombia",
+"location": "Mexico",
 "source": "Greenhouse",
 "why": "on-site outside India",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7116700003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009621003"
 },
 {
 "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
@@ -1765,18 +1709,18 @@
 {
 "title": "Springboard Internship - Creative 2D",
 "company": "Landor",
-"location": "Mumbai",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
-},
-{
-"title": "Springboard Internship - Creative 2D",
-"company": "Landor",
 "location": "Delhi",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
+},
+{
+"title": "Springboard Internship - Creative 2D",
+"company": "Landor",
+"location": "Mumbai",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
 },
 {
 "title": "BDR intern",
@@ -1907,36 +1851,12 @@
 "url": "https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c"
 },
 {
-"title": "Capital Markets Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "New York, NY",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892"
-},
-{
 "title": "Corporate Finance Intern (Summer 2027)",
 "company": "Robinhood",
 "location": "New York, NY",
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464"
-},
-{
-"title": "Corporate Systems Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Menlo Park, CA",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
-},
-{
-"title": "Crypto Compliance Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "New York, NY",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058"
 },
 {
 "title": "Crypto Partnership Intern (Summer 2027)",
@@ -1963,38 +1883,6 @@
 "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292"
 },
 {
-"title": "Financial Analyst Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "New York, NY",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220"
-},
-{
-"title": "Financial Reporting Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Menlo Park, CA",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675"
-},
-{
-"title": "Government Affairs Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "Washington, DC",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762"
-},
-{
-"title": "Internal Communications Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "New York, NY",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429"
-},
-{
 "title": "Investor Relations Intern (Summer 2027)",
 "company": "Robinhood",
 "location": "New York, NY",
@@ -2009,14 +1897,6 @@
 "source": "Greenhouse",
 "why": "role not in your list",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614"
-},
-{
-"title": "Product Design Intern (Summer 2027)",
-"company": "Robinhood",
-"location": "New York, NY",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644"
 },
 {
 "title": "Product Regulatory and Privacy Intern (Summer 2027)",
@@ -2045,18 +1925,10 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Brazil",
+"location": "Mexico",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195951003"
-},
-{
-"title": "Graphic Design Intern",
-"company": "Sezzle",
-"location": "Argentina",
-"source": "Greenhouse",
-"why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
 },
 {
 "title": "Graphic Design Intern",
@@ -2069,6 +1941,14 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
+"location": "Argentina",
+"source": "Greenhouse",
+"why": "role not in your list",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+},
+{
+"title": "Graphic Design Intern",
+"company": "Sezzle",
 "location": "Peru",
 "source": "Greenhouse",
 "why": "role not in your list",
@@ -2077,10 +1957,10 @@
 {
 "title": "Graphic Design Intern",
 "company": "Sezzle",
-"location": "Mexico",
+"location": "Brazil",
 "source": "Greenhouse",
 "why": "role not in your list",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195951003"
 },
 {
 "title": "Product Data Intern",
